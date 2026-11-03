@@ -1,0 +1,17 @@
+RAPPORTKONTROLL 2026-11-03 – VERSION 0.3
+Författare: Daniel Andersin Cortez
+Kurs: 1ME321 Webbteknik, LNU Webbprogrammerare
+Utgångspunkt: sparade projektfiler i den öppna VS Code-mappen.
+Tidigare lokala borttagningar i rapporten har bevarats.
+Sju ifyllnadsstycken och en bildarbetsruta har ersatts med saklig text.
+Tomma fält i bild- och testdokumentationen har ersatts med faktisk status.
+Ingen mänsklig testomgång eller manuell bildredigering påstås vara genomförd.
+Inga kvarvarande ifyllnadsmarkörer eller tillhörande CSS-regler i rapporten.
+Namn och kursuppgifter är ifyllda. Sidreferenserna är kvar.
+9 HTML-dokument; 203 lokala referenser utan saknade mål eller fragment.
+html-validate: 0 fel, 0 varningar. CSS: 380 deklarationer accepterade i Chrome.
+Layout kontrollerad vid 350, 600, 900 och 1440 px utan sidöverflöde.
+18 axe-körningar utan identifierade överträdelser; verktygsbegränsningar redovisas i rapporten.
+18 kontroller med 200 procent rottext vid 320/350 px utan sidöverflöde.
+Formulärvalidering, demomeddelande och responsivt bildbyte fungerar i lokala kontroller.
+Ingen extern uppladdning, officiell W3C-validering eller publicering har genomförts.

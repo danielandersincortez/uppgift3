@@ -1,0 +1,335 @@
+{
+  "date": "2026-11-03",
+  "tools": {
+    "html": "html-validate 10.0.0, html-validate:standard",
+    "css": "css-tree 3.1.0 syntax parser and declaration lexer"
+  },
+  "html": [
+    {
+      "file": "grupptraning.html",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "file": "gym.html",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "file": "index.html",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "file": "kontakt.html",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "file": "om-oss.html",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "file": "priser.html",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "file": "pt.html",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "file": "rapport.html",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "file": "traning.html",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    }
+  ],
+  "css": [
+    {
+      "file": "css/style.css",
+      "errors": [],
+      "lexerLimitations": [
+        {
+          "property": "width",
+          "value": "min(1180px,calc(100% - 2.5rem))",
+          "line": 16,
+          "message": "Mismatch\n  syntax: auto | <length> | <percentage> | min-content | max-content | fit-content | fit-content( <length-percentage> ) | stretch | <-non-standard-size>\n   value: min(1180px,calc(100% - 2.5rem))\n  --------^"
+        },
+        {
+          "property": "font-size",
+          "value": "clamp(2.65rem,6.4vw,5.6rem)",
+          "line": 32,
+          "message": "Mismatch\n  syntax: <absolute-size> | <relative-size> | <length-percentage>\n   value: clamp(2.65rem,6.4vw,5.6rem)\n  --------^"
+        },
+        {
+          "property": "font-size",
+          "value": "clamp(1.9rem,3.4vw,3rem)",
+          "line": 33,
+          "message": "Mismatch\n  syntax: <absolute-size> | <relative-size> | <length-percentage>\n   value: clamp(1.9rem,3.4vw,3rem)\n  --------^"
+        },
+        {
+          "property": "font-size",
+          "value": "clamp(2.6rem,5.5vw,4.5rem)",
+          "line": 69,
+          "message": "Mismatch\n  syntax: <absolute-size> | <relative-size> | <length-percentage>\n   value: clamp(2.6rem,5.5vw,4.5rem)\n  --------^"
+        }
+      ],
+      "unverified": [
+        {
+          "property": "--ink",
+          "line": 1,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "--muted",
+          "line": 1,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "--paper",
+          "line": 1,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "--white",
+          "line": 1,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "--line",
+          "line": 2,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "--orange",
+          "line": 2,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "--green",
+          "line": 2,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "--dark",
+          "line": 2,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "--radius",
+          "line": 2,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "background",
+          "line": 8,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "color",
+          "line": 8,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "background",
+          "line": 19,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "background",
+          "line": 20,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "border-bottom",
+          "line": 20,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "background",
+          "line": 28,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "background",
+          "line": 37,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "color",
+          "line": 38,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "border-radius",
+          "line": 41,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "background",
+          "line": 41,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "background",
+          "line": 42,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "background",
+          "line": 44,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "color",
+          "line": 47,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "border-block",
+          "line": 48,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "color",
+          "line": 50,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "color",
+          "line": 53,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "border",
+          "line": 55,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "border-radius",
+          "line": 55,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "color",
+          "line": 56,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "color",
+          "line": 57,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "background",
+          "line": 59,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "background",
+          "line": 60,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "border-radius",
+          "line": 60,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "color",
+          "line": 63,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "border-bottom",
+          "line": 65,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "background",
+          "line": 67,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "border-color",
+          "line": 67,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "border-bottom",
+          "line": 76,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "background",
+          "line": 82,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "border-bottom",
+          "line": 83,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "border",
+          "line": 87,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "border-radius",
+          "line": 87,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "color",
+          "line": 92,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        },
+        {
+          "property": "color",
+          "line": 104,
+          "reason": "CSS custom property or var() requires computed/browser checking"
+        }
+      ],
+      "browserRejected": [],
+      "declarationsChecked": 322
+    },
+    {
+      "file": "rapport-inline.css",
+      "errors": [],
+      "lexerLimitations": [
+        {
+          "property": "padding",
+          "value": "clamp(1rem,4vw,3rem)",
+          "line": 6,
+          "message": "Mismatch\n  syntax: [ <length> | <percentage> ]{1,4}\n   value: clamp(1rem,4vw,3rem)\n  --------^"
+        },
+        {
+          "property": "font-size",
+          "value": "clamp(2rem,5vw,3rem)",
+          "line": 8,
+          "message": "Mismatch\n  syntax: <absolute-size> | <relative-size> | <length-percentage>\n   value: clamp(2rem,5vw,3rem)\n  --------^"
+        }
+      ],
+      "unverified": [],
+      "browserRejected": [],
+      "declarationsChecked": 58
+    }
+  ]
+}

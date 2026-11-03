@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Prova ActiveZones kontaktformulär och läs fiktiva öppettider och besöksinformation.">
+    <title>Kontakt och provträning | ActiveZone Träningscenter</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip" href="#innehall">Hoppa till innehållet</a>
+    <div class="topline">
+      ACTIVEZONE TRÄNINGSCENTER · FIKTIVT STUDIEPROJEKT
+    </div>
+    <header class="header">
+      <div class="wrap header-row">
+        <a class="logo" href="index.html" aria-label="ActiveZone, startsida">active<span>zone</span> ↗</a>
+        <nav class="global" aria-label="Huvudmeny">
+          <a href="index.html">Start</a><a href="traning.html">Träning</a><a href="priser.html">Priser</a><a href="om-oss.html">Om oss</a><a href="kontakt.html" aria-current="page">Kontakt</a><a class="nav-cta" href="kontakt.html#provtraning">Provträna</a>
+        </nav>
+      </div>
+    </header>
+    <main id="innehall" class="wrap">
+      <nav class="breadcrumb" aria-label="Brödsmulor">
+        <a href="index.html">Start</a><span aria-current="page">Kontakt och provträning</span>
+      </nav>
+      <header class="page-title">
+        <p class="eyebrow">
+          Kontakt / Provträning
+        </p>
+        <h1>
+          Ditt första steg börjar här.
+        </h1>
+        <p class="intro">
+          Fråga om träningen eller prova formuläret för ett första besök. Webbplatsen är en lokal demo och tar inte emot verkliga förfrågningar.
+        </p>
+      </header>
+      <section class="section split" id="provtraning">
+        <div>
+          <h2>
+            Kontakt &amp; provträning
+          </h2>
+          <p class="note" id="form-info">
+            <strong>Demo:</strong> använd påhittade uppgifter. Formuläret kontrolleras av webbläsaren men ingen bokning eller kontakt med ActiveZone sker. Vid test visas fälten i webbadressen.
+          </p>
+          <div id="form-demo" class="note form-result" tabindex="-1">
+            <strong>Du har testat formuläret.</strong> Ingen bokning har gjorts. Fälten i webbadressen är bara en lokal demonstration.
+          </div>
+          <form action="kontakt.html#form-demo" method="get" aria-describedby="form-info">
+            <fieldset>
+              <legend>
+                1. Vad vill du göra?
+              </legend>
+              <label class="choice">
+                <input type="radio" name="arende" value="provtraning" required checked> Önska provträning
+              </label>
+              <label class="choice">
+                <input type="radio" name="arende" value="pt"> Fråga om PT-samtal
+              </label>
+              <label class="choice">
+                <input type="radio" name="arende" value="fraga"> Ställa en annan fråga
+              </label>
+            </fieldset>
+            <fieldset>
+              <legend>
+                2. Dina exempeluppgifter
+              </legend>
+              <p class="small">
+                Fält markerade med * är obligatoriska.
+              </p>
+              <div class="fields">
+                <label>
+                  Namn *<input type="text" name="namn" autocomplete="name" maxlength="80" required>
+                </label>
+                <label>
+                  E-post *<input type="email" name="epost" autocomplete="email" maxlength="120" required>
+                </label>
+                <label>
+                  Telefon (frivilligt)<input type="tel" name="telefon" autocomplete="tel" maxlength="30">
+                </label>
+                <label>
+                  Önskat datum (frivilligt)<input type="date" name="datum">
+                </label>
+                <label>
+                  Träningsform<select name="traningsform"><option value="osaker">Jag är osäker</option><option value="gym">Gym</option><option value="grupp">Gruppträning</option><option value="pt">Personlig träning</option></select>
+                </label>
+                <label>
+                  Önskad tid<select name="tid"><option value="ingen">Välj tid (frivilligt)</option><option value="10-12">10.00–12.00</option><option value="12-16">12.00–16.00</option><option value="16-19">16.00–19.00</option></select>
+                </label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>
+                3. Berätta lite mer
+              </legend>
+              <label>
+                Meddelande (frivilligt)<textarea name="meddelande" maxlength="1000" placeholder="Exempel: Jag är ny på gymmet och vill ha en introduktion."></textarea>
+              </label>
+              <label class="choice">
+                <input type="checkbox" name="introduktion" value="ja"> Jag vill ha en introduktion till gymmet.
+              </label>
+              <label class="choice">
+                <input type="checkbox" name="demo" value="ja" required> Jag förstår att detta är ett demoformulär och använder påhittade uppgifter. *
+              </label>
+            </fieldset>
+            <button class="button" type="submit">Testa formuläret →</button>
+          </form>
+        </div>
+        <aside class="card">
+          <p class="eyebrow">
+            Besök oss i exemplet
+          </p>
+          <h2>
+            Hitta hit
+          </h2>
+          <p>
+            Rörelsevägen 12<br>Växjö<br><span class="small">Fiktiv adress, ingen verklig träningsanläggning.</span>
+          </p>
+          <h3>
+            Öppettider
+          </h3>
+          <p>
+            <strong>Gym:</strong> alla dagar 05.00–23.00.<br><strong>Reception:</strong> vardagar 10.00–19.00.<br><strong>Helger:</strong> receptionen är stängd.
+          </p>
+          <p>
+            Provträning sker under bemannad tid enligt vårt exempel. Datum och tid i formuläret är önskemål, inte en bokning.
+          </p>
+          <h3>
+            Inför ditt första besök
+          </h3>
+          <p>
+            Ta med rena inomhusskor, vattenflaska och handduk. Planera ungefär en timme om du vill kombinera introduktion och ett kort pass.
+          </p>
+          <a href="priser.html">Läs priser och villkor →</a>
+        </aside>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <p class="logo">
+              active<span>zone</span> ↗
+            </p>
+            <p>
+              En plats för rörelse, gemenskap och nya vanor.
+            </p>
+            <p class="small">
+              Exempeladress: Rörelsevägen 12, Växjö.<br>Gym: alla dagar 05.00–23.00. Reception: vardagar 10.00–19.00.
+            </p>
+          </div>
+          <div>
+            <h2>
+              Hitta rätt
+            </h2>
+            <nav aria-label="Sidfotsmeny">
+              <a href="gym.html">Gym</a><a href="grupptraning.html">Gruppträning</a><a href="pt.html">PT</a><a href="priser.html">Priser</a><a href="kontakt.html">Kontakt</a>
+            </nav>
+            <a class="report" href="rapport.html">Läs projektrapporten →</a>
+          </div>
+        </div>
+        <p class="footer-bottom">
+          © 2026 ActiveZone · Fiktivt träningscenter. Alla priser, personer, tider och erbjudanden är exempel. Ingen verklig bokning sker.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

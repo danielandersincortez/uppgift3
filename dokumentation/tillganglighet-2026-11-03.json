@@ -1,0 +1,377 @@
+{
+  "date": "2026-11-03",
+  "browser": "154.0.8037.98",
+  "tool": "axe-core 4.10.3",
+  "scans": [
+    {
+      "file": "grupptraning.html",
+      "width": 350,
+      "violations": [],
+      "incomplete": [],
+      "passes": 19
+    },
+    {
+      "file": "grupptraning.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [],
+      "passes": 19
+    },
+    {
+      "file": "gym.html",
+      "width": 350,
+      "violations": [],
+      "incomplete": [],
+      "passes": 16
+    },
+    {
+      "file": "gym.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [],
+      "passes": 16
+    },
+    {
+      "file": "index.html",
+      "width": 350,
+      "violations": [],
+      "incomplete": [],
+      "passes": 22
+    },
+    {
+      "file": "index.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [],
+      "passes": 22
+    },
+    {
+      "file": "kontakt.html",
+      "width": 350,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ],
+      "passes": 21,
+      "textareaContrastRecheck": {
+        "violations": 0,
+        "incomplete": 1,
+        "textColor": "rgb(22, 38, 34)",
+        "placeholderColor": "rgb(83, 99, 94)",
+        "background": "rgb(255, 255, 255)"
+      }
+    },
+    {
+      "file": "kontakt.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ],
+      "passes": 21,
+      "textareaContrastRecheck": {
+        "violations": 0,
+        "incomplete": 1,
+        "textColor": "rgb(22, 38, 34)",
+        "placeholderColor": "rgb(83, 99, 94)",
+        "background": "rgb(255, 255, 255)"
+      }
+    },
+    {
+      "file": "om-oss.html",
+      "width": 350,
+      "violations": [],
+      "incomplete": [],
+      "passes": 16
+    },
+    {
+      "file": "om-oss.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [],
+      "passes": 16
+    },
+    {
+      "file": "priser.html",
+      "width": 350,
+      "violations": [],
+      "incomplete": [],
+      "passes": 19
+    },
+    {
+      "file": "priser.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [],
+      "passes": 19
+    },
+    {
+      "file": "pt.html",
+      "width": 350,
+      "violations": [],
+      "incomplete": [],
+      "passes": 15
+    },
+    {
+      "file": "pt.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [],
+      "passes": 15
+    },
+    {
+      "file": "rapport.html",
+      "width": 350,
+      "violations": [],
+      "incomplete": [],
+      "passes": 18
+    },
+    {
+      "file": "rapport.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [],
+      "passes": 18
+    },
+    {
+      "file": "traning.html",
+      "width": 350,
+      "violations": [],
+      "incomplete": [],
+      "passes": 17
+    },
+    {
+      "file": "traning.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [],
+      "passes": 17
+    }
+  ],
+  "keyboard": [
+    {
+      "file": "grupptraning.html",
+      "tabs": 22,
+      "distinct": 16,
+      "failures": []
+    },
+    {
+      "file": "gym.html",
+      "tabs": 22,
+      "distinct": 16,
+      "failures": []
+    },
+    {
+      "file": "index.html",
+      "tabs": 21,
+      "distinct": 19,
+      "failures": []
+    },
+    {
+      "file": "kontakt.html",
+      "tabs": 29,
+      "distinct": 24,
+      "failures": []
+    },
+    {
+      "file": "om-oss.html",
+      "tabs": 17,
+      "distinct": 14,
+      "failures": []
+    },
+    {
+      "file": "priser.html",
+      "tabs": 22,
+      "distinct": 19,
+      "failures": []
+    },
+    {
+      "file": "pt.html",
+      "tabs": 21,
+      "distinct": 15,
+      "failures": []
+    },
+    {
+      "file": "rapport.html",
+      "tabs": 28,
+      "distinct": 27,
+      "failures": []
+    },
+    {
+      "file": "traning.html",
+      "tabs": 24,
+      "distinct": 19,
+      "failures": []
+    }
+  ],
+  "enlarged": [
+    {
+      "file": "grupptraning.html",
+      "width": 320,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 320,
+      "viewport": 320,
+      "elements": []
+    },
+    {
+      "file": "grupptraning.html",
+      "width": 350,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 350,
+      "viewport": 350,
+      "elements": []
+    },
+    {
+      "file": "gym.html",
+      "width": 320,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 320,
+      "viewport": 320,
+      "elements": []
+    },
+    {
+      "file": "gym.html",
+      "width": 350,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 350,
+      "viewport": 350,
+      "elements": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 320,
+      "viewport": 320,
+      "elements": []
+    },
+    {
+      "file": "index.html",
+      "width": 350,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 350,
+      "viewport": 350,
+      "elements": []
+    },
+    {
+      "file": "kontakt.html",
+      "width": 320,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 320,
+      "viewport": 320,
+      "elements": []
+    },
+    {
+      "file": "kontakt.html",
+      "width": 350,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 350,
+      "viewport": 350,
+      "elements": []
+    },
+    {
+      "file": "om-oss.html",
+      "width": 320,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 320,
+      "viewport": 320,
+      "elements": []
+    },
+    {
+      "file": "om-oss.html",
+      "width": 350,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 350,
+      "viewport": 350,
+      "elements": []
+    },
+    {
+      "file": "priser.html",
+      "width": 320,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 320,
+      "viewport": 320,
+      "elements": []
+    },
+    {
+      "file": "priser.html",
+      "width": 350,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 350,
+      "viewport": 350,
+      "elements": []
+    },
+    {
+      "file": "pt.html",
+      "width": 320,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 320,
+      "viewport": 320,
+      "elements": []
+    },
+    {
+      "file": "pt.html",
+      "width": 350,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 350,
+      "viewport": 350,
+      "elements": []
+    },
+    {
+      "file": "rapport.html",
+      "width": 320,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 320,
+      "viewport": 320,
+      "elements": []
+    },
+    {
+      "file": "rapport.html",
+      "width": 350,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 350,
+      "viewport": 350,
+      "elements": []
+    },
+    {
+      "file": "traning.html",
+      "width": 320,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 320,
+      "viewport": 320,
+      "elements": []
+    },
+    {
+      "file": "traning.html",
+      "width": 350,
+      "mode": "200% rottext, smal visningsyta; inte faktisk webblasarmenyzoom",
+      "overflow": false,
+      "scrollWidth": 350,
+      "viewport": 350,
+      "elements": []
+    }
+  ]
+}

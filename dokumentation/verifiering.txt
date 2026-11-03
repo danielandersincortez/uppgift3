@@ -1,0 +1,33 @@
+ACTIVEZONE – LOKAL SLUTKONTROLL
+Datum: 2026-11-03
+9 HTML-dokument; 203 lokala referenser utan saknade filer, fel skiftläge eller saknade ankare.
+html-validate 10.0.0: 0 fel, 0 varningar i nio dokument.
+css-tree 3.1.0: inga kvarstående parser-/lexerfel efter separat kontroll av moderna matematikfunktioner i Chrome.
+Chrome CSS.supports: samtliga 380 kontrollerade deklarationer accepteras. Detta är inte fullständig W3C-validering.
+CSS-variabler och var() kan inte fullständigt verifieras av lexern; detaljer i JSON-protokollet.
+Axe-core 4.10.3, WCAG 2/2.1 A och AA: 18 sid-/breddkombinationer utan identifierade överträdelser.
+Meddelandefältets kontrast markerades som ofullständigt bedömd i två körningar; färger separat kontrollerade, platshållartext cirka 6,34:1 mot vitt.
+Tangentbord: inga registrerade fokusfel i den automatiserade genomgången.
+200 procent rottext vid 320 och 350 px: 18 kontroller utan horisontellt sidöverflöde. Inte faktisk menyzoom.
+HTML/CSS/SVG-kodkommentarer: 0.
+En gemensam extern CSS på åtta verksamhetssidor; rapporten har egen inbäddad CSS.
+En h1 och ett main per sida; alla bilder har alt-attribut.
+
+WEBBLÄSARKONTROLL – Google Chrome (lokala filer)
+350 px: 9 sidor, ingen horisontell sidrullning och alla bilder inlästa.
+600 px: 9 sidor, ingen horisontell sidrullning och alla bilder inlästa.
+900 px: 9 sidor, ingen horisontell sidrullning och alla bilder inlästa.
+1440 px: 9 sidor, ingen horisontell sidrullning och alla bilder inlästa.
+picture vid 350 px: traning-mobil.svg.
+picture vid 1440 px: traning-desktop.svg.
+Formulär: tomma obligatoriska fält och felaktigt e-postformat avvisas. Giltig demoinmatning visar demomeddelande.
+Tangentbord: hopplänken är första tabbstopp på startsidan.
+Fel: 0
+
+A1–A3: fyra tekniska uppgifter vid 350, 900 och 1440 px godkända via lokal HTTP-server.
+Ingen extern uppladdning eller W3C-validering har utförts enligt avgränsningen till lokal granskning.
+Verkliga mänskliga T1–T3 är bortvalda och inte genomförda; VG-kravet är inte uppfyllt.
+Manuell bildredigering och kontroll på fysisk mobil/med skärmläsare är inte genomförda.
+Automatiska kontroller garanterar inte full tillgänglighet eller betyg.
+
+Rapportversion 0.3: ifyllnadsrutor ersatta med text, oanvänd rutformatering borttagen och stöddokument uppdaterade. Alla kontroller ovan omkörda efter rapportredigeringen.

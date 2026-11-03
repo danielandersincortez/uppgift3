@@ -1,0 +1,139 @@
+{
+  "date": "2026-11-03",
+  "browserVersion": "154.0.8037.98",
+  "environment": "Lokalt installerad Google Chrome, headless via Playwright på Windows; simulerade visningsytor, inga fysiska mobiler eller mänskliga deltagare.",
+  "rounds": [
+    {
+      "id": "A1",
+      "width": 350,
+      "height": 1000,
+      "tasks": [
+        {
+          "task": "Hitta introduktion",
+          "route": "Start → Träning → Gym",
+          "outcome": "Godkänd teknisk kontroll",
+          "observation": "Information om introduktion på cirka 25 minuter återfinns i gymmets huvudtext. Ingen slutsats om mänsklig begriplighet dras."
+        },
+        {
+          "task": "Jämför pris och villkor",
+          "route": "Gym → Priser",
+          "outcome": "Godkänd teknisk kontroll",
+          "observation": "Kontrollerat att 399 och kalendermånad finns på prissidan. Programmet kontrollerar textens förekomst, inte att en person tolkar villkoren rätt."
+        },
+        {
+          "task": "Hitta lugnare gruppass",
+          "route": "Priser → Träning → Gruppträning",
+          "outcome": "Godkänd teknisk kontroll",
+          "observation": "Schemarad: Onsdag 12.00 Mjuk rörelse 45 min; Lördag 10.00 Mjuk rörelse 45 min. Beskrivning och schema kan hämtas; mänsklig sökväg har inte observerats."
+        },
+        {
+          "task": "Prova kontaktvägen",
+          "route": "Gruppträning → Provträna → formulär → demomeddelande",
+          "outcome": "Delvis godkänd; listalternativ saknas",
+          "observation": "Tomma obligatoriska fält avvisas: true. Felaktig e-post avvisas: true. Demomeddelande synligt: true. Gym finns som separat val: false. 10.00–12.00 finns som separat val: false. Demoförsöket genomfördes med Gruppträning och påhittade uppgifter.",
+          "options": [
+            "Jag är osäker",
+            "Gruppträning",
+            "Personlig träning"
+          ],
+          "times": [
+            "Välj tid (frivilligt)",
+            "12.00–16.00",
+            "16.00–19.00"
+          ]
+        }
+      ],
+      "picture": "traning-mobil.svg",
+      "overflow": false,
+      "skipFirst": true
+    },
+    {
+      "id": "A2",
+      "width": 900,
+      "height": 1000,
+      "tasks": [
+        {
+          "task": "Hitta introduktion",
+          "route": "Start → Träning → Gym",
+          "outcome": "Godkänd teknisk kontroll",
+          "observation": "Information om introduktion på cirka 25 minuter återfinns i gymmets huvudtext. Ingen slutsats om mänsklig begriplighet dras."
+        },
+        {
+          "task": "Jämför pris och villkor",
+          "route": "Gym → Priser",
+          "outcome": "Godkänd teknisk kontroll",
+          "observation": "Kontrollerat att 399 och kalendermånad finns på prissidan. Programmet kontrollerar textens förekomst, inte att en person tolkar villkoren rätt."
+        },
+        {
+          "task": "Hitta lugnare gruppass",
+          "route": "Priser → Träning → Gruppträning",
+          "outcome": "Godkänd teknisk kontroll",
+          "observation": "Schemarad: Onsdag 12.00 Mjuk rörelse 45 min; Lördag 10.00 Mjuk rörelse 45 min. Beskrivning och schema kan hämtas; mänsklig sökväg har inte observerats."
+        },
+        {
+          "task": "Prova kontaktvägen",
+          "route": "Gruppträning → Provträna → formulär → demomeddelande",
+          "outcome": "Delvis godkänd; listalternativ saknas",
+          "observation": "Tomma obligatoriska fält avvisas: true. Felaktig e-post avvisas: true. Demomeddelande synligt: true. Gym finns som separat val: false. 10.00–12.00 finns som separat val: false. Demoförsöket genomfördes med Gruppträning och påhittade uppgifter.",
+          "options": [
+            "Jag är osäker",
+            "Gruppträning",
+            "Personlig träning"
+          ],
+          "times": [
+            "Välj tid (frivilligt)",
+            "12.00–16.00",
+            "16.00–19.00"
+          ]
+        }
+      ],
+      "picture": "traning-desktop.svg",
+      "overflow": false,
+      "skipFirst": true
+    },
+    {
+      "id": "A3",
+      "width": 1440,
+      "height": 1000,
+      "tasks": [
+        {
+          "task": "Hitta introduktion",
+          "route": "Start → Träning → Gym",
+          "outcome": "Godkänd teknisk kontroll",
+          "observation": "Information om introduktion på cirka 25 minuter återfinns i gymmets huvudtext. Ingen slutsats om mänsklig begriplighet dras."
+        },
+        {
+          "task": "Jämför pris och villkor",
+          "route": "Gym → Priser",
+          "outcome": "Godkänd teknisk kontroll",
+          "observation": "Kontrollerat att 399 och kalendermånad finns på prissidan. Programmet kontrollerar textens förekomst, inte att en person tolkar villkoren rätt."
+        },
+        {
+          "task": "Hitta lugnare gruppass",
+          "route": "Priser → Träning → Gruppträning",
+          "outcome": "Godkänd teknisk kontroll",
+          "observation": "Schemarad: Onsdag 12.00 Mjuk rörelse 45 min; Lördag 10.00 Mjuk rörelse 45 min. Beskrivning och schema kan hämtas; mänsklig sökväg har inte observerats."
+        },
+        {
+          "task": "Prova kontaktvägen",
+          "route": "Gruppträning → Provträna → formulär → demomeddelande",
+          "outcome": "Delvis godkänd; listalternativ saknas",
+          "observation": "Tomma obligatoriska fält avvisas: true. Felaktig e-post avvisas: true. Demomeddelande synligt: true. Gym finns som separat val: false. 10.00–12.00 finns som separat val: false. Demoförsöket genomfördes med Gruppträning och påhittade uppgifter.",
+          "options": [
+            "Jag är osäker",
+            "Gruppträning",
+            "Personlig träning"
+          ],
+          "times": [
+            "Välj tid (frivilligt)",
+            "12.00–16.00",
+            "16.00–19.00"
+          ]
+        }
+      ],
+      "picture": "traning-desktop.svg",
+      "overflow": false,
+      "skipFirst": true
+    }
+  ]
+}
