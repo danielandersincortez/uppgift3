@@ -14,7 +14,7 @@
 3. Tre tänka-högt-test med verkliga personer har valts bort 2026-11-03. Det kravet är därför inte uppfyllt. De tekniska A1–A3 är inte mänskliga användartest.
 4. Kontrollera HTML och CSS i kursens validatorer. De lokala testerna ersätter inte W3C-validering.
 5. Rapporten har jämförts med kursens officiella mall (hämtad 2026-10-30). Slutför egna bokreferenser enligt Harvard och behåll endast uppgifter som stämmer med ditt faktiska arbete.
-6. Publicera själv enligt kursens anvisning när din lösning är klar. Projektet är ännu inte publicerat.
+6. Webbplatsen är publicerad på https://uppgift3gym.netlify.app/ och källkoden finns på https://github.com/danielandersincortez/uppgift3. Teknisk livekontroll genomförd 2026-11-03; se rapporten och dokumentation/publiceringskontroll-2026-11-03.json. Provning i andra webbläsare återstår.
 
 ## Formulär
 Endast HTML och CSS används. Webbläsaren kontrollerar obligatoriska fält och e-postformat. Formuläret går tillbaka till kontakt.html och visar ett demomeddelande. Inga riktiga bokningar eller utskick sker. GET-fälten syns i URL:en: använd endast påhittade uppgifter, även under användartest.
@@ -39,4 +39,6 @@ Sidreferenser för Learning Web Design har lagts till i rapporten 2026-11-02 uti
 
 2026-11-03: Lokal slutgranskning med html-validate 10.0.0, css-tree 3.1.0 och axe-core 4.10.3. Nio HTML-filer utan rapporterade fel eller varningar. CSS-parser och Chrome accepterar kontrollerade deklarationer; verktygsbegränsningar finns i protokollet. Arton axe-körningar utan identifierade överträdelser; meddelandefältets kontrast är markerad som ofullständigt bedömd och färgerna har kontrollerats separat. Fokus, tangentbordsåtkomst och 200 procent rottext har förbättrats. Ingen extern W3C-validering har utförts enligt avgränsningen till lokal granskning.
 
-2026-11-03: Rapportversion 0.3 utgår från den sparade rapporten i det öppna VS Code-projektet. Lokala borttagningar är bevarade. Samtliga sju ifyllnadsstycken och bildarbetsrutan har ersatts med saklig redovisning; oanvänd rutformatering har tagits bort. Bild- och testdokumentationen innehåller faktisk status i stället för tomma fält. Bokavsnittens fulltext, manuell bildredigering, mänskliga tester och publicering påstås inte vara genomförda.
+2026-11-03: Rapportversion 0.3 utgår från den sparade rapporten i det öppna VS Code-projektet. Lokala borttagningar är bevarade. Samtliga sju ifyllnadsstycken och bildarbetsrutan har ersatts med saklig redovisning; oanvänd rutformatering har tagits bort. Bild- och testdokumentationen innehåller faktisk status i stället för tomma fält. Vid uppdateringen till version 0.3 påstods inte läsning av bokavsnittens fulltext, manuell bildredigering, mänskliga tester eller publicering vara genomförda.
+
+2026-11-03: Rapportversion 0.4 dokumenterar den nya publiceringsadressen och livekontroll av nio sidor vid 350 och 1440 px. Netlifys tillagda skript skiljs från projektets egen HTML/CSS. Ingen uppladdning till externa validatorer har gjorts.

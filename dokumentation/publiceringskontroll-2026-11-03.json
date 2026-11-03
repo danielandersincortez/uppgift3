@@ -1,0 +1,323 @@
+{
+  "pages": [
+    {
+      "name": "index",
+      "status": 200,
+      "title": "Träning som passar ditt liv | ActiveZone Träningscenter",
+      "h1": 1,
+      "broken": 0,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "name": "traning",
+      "status": 200,
+      "title": "Hitta din träningsform | ActiveZone Träningscenter",
+      "h1": 1,
+      "broken": 0,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "name": "gym",
+      "status": 200,
+      "title": "Gym | ActiveZone Träningscenter",
+      "h1": 1,
+      "broken": 0,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "name": "grupptraning",
+      "status": 200,
+      "title": "Gruppträning | ActiveZone Träningscenter",
+      "h1": 1,
+      "broken": 0,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "name": "pt",
+      "status": 200,
+      "title": "Personlig träning | ActiveZone Träningscenter",
+      "h1": 1,
+      "broken": 0,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "name": "priser",
+      "status": 200,
+      "title": "Priser | ActiveZone Träningscenter",
+      "h1": 1,
+      "broken": 0,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "name": "om-oss",
+      "status": 200,
+      "title": "Om oss | ActiveZone Träningscenter",
+      "h1": 1,
+      "broken": 0,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "name": "kontakt",
+      "status": 200,
+      "title": "Kontakt och provträning | ActiveZone Träningscenter",
+      "h1": 1,
+      "broken": 0,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "name": "rapport",
+      "status": 200,
+      "title": "Projektrapport – ActiveZone",
+      "h1": 1,
+      "broken": 0,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "url": "https://uppgift3gym.netlify.app/images/favicon.svg",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/css/style.css",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/traning",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/priser",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/om-oss",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/kontakt",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/images/traning-mobil.svg",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/images/traning-desktop.svg",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/gym",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/grupptraning",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/pt",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/rapport",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/kontakt.html",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/dokumentation/bildredigering.md",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/dokumentation/anvandartest.md",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/dokumentation/tillganglighet-2026-11-03.json",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/dokumentation/lokal-kodkontroll-2026-11-03.json",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/dokumentation/verifiering.txt",
+      "status": 200
+    }
+  ],
+  "checks": [
+    {
+      "name": "index",
+      "width": 350,
+      "overflow": false,
+      "picture": "https://uppgift3gym.netlify.app/images/traning-mobil.svg",
+      "reportLink": true,
+      "form": null
+    },
+    {
+      "name": "index",
+      "width": 1440,
+      "overflow": false,
+      "picture": "https://uppgift3gym.netlify.app/images/traning-desktop.svg",
+      "reportLink": true,
+      "form": null
+    },
+    {
+      "name": "traning",
+      "width": 350,
+      "overflow": false,
+      "reportLink": true,
+      "form": null
+    },
+    {
+      "name": "traning",
+      "width": 1440,
+      "overflow": false,
+      "reportLink": true,
+      "form": null
+    },
+    {
+      "name": "gym",
+      "width": 350,
+      "overflow": false,
+      "reportLink": true,
+      "form": null
+    },
+    {
+      "name": "gym",
+      "width": 1440,
+      "overflow": false,
+      "reportLink": true,
+      "form": null
+    },
+    {
+      "name": "grupptraning",
+      "width": 350,
+      "overflow": false,
+      "reportLink": true,
+      "form": null
+    },
+    {
+      "name": "grupptraning",
+      "width": 1440,
+      "overflow": false,
+      "reportLink": true,
+      "form": null
+    },
+    {
+      "name": "pt",
+      "width": 350,
+      "overflow": false,
+      "reportLink": true,
+      "form": null
+    },
+    {
+      "name": "pt",
+      "width": 1440,
+      "overflow": false,
+      "reportLink": true,
+      "form": null
+    },
+    {
+      "name": "priser",
+      "width": 350,
+      "overflow": false,
+      "reportLink": true,
+      "form": null
+    },
+    {
+      "name": "priser",
+      "width": 1440,
+      "overflow": false,
+      "reportLink": true,
+      "form": null
+    },
+    {
+      "name": "om-oss",
+      "width": 350,
+      "overflow": false,
+      "reportLink": true,
+      "form": null
+    },
+    {
+      "name": "om-oss",
+      "width": 1440,
+      "overflow": false,
+      "reportLink": true,
+      "form": null
+    },
+    {
+      "name": "kontakt",
+      "width": 350,
+      "overflow": false,
+      "reportLink": true,
+      "form": {
+        "action": "https://uppgift3gym.netlify.app/kontakt.html#form-demo",
+        "method": "get",
+        "required": 4,
+        "labels": true
+      }
+    },
+    {
+      "name": "kontakt",
+      "width": 1440,
+      "overflow": false,
+      "reportLink": true,
+      "form": {
+        "action": "https://uppgift3gym.netlify.app/kontakt.html#form-demo",
+        "method": "get",
+        "required": 4,
+        "labels": true
+      }
+    },
+    {
+      "name": "rapport",
+      "width": 350,
+      "overflow": false,
+      "reportLink": true,
+      "form": null
+    },
+    {
+      "name": "rapport",
+      "width": 1440,
+      "overflow": false,
+      "reportLink": true,
+      "form": null
+    }
+  ],
+  "browser": "154.0.8037.98",
+  "date": "2026-11-03",
+  "url": "https://uppgift3gym.netlify.app/",
+  "method": "Automatiserad läskontroll i Google Chrome via Playwright på Windows. Ingen formulärinmatning eller inskickning i denna livekontroll.",
+  "phase": "Livekontroll före uppdatering av rapportens publiceringsuppgifter.",
+  "limitations": [
+    "Simulerade visningsytor, inga fysiska mobiler.",
+    "Inte mänskliga tänka-högt-tester.",
+    "Ingen extern HTML/CSS-validering.",
+    "Netlify lägger till ett eget skript; projektets lokala HTML saknar script-element."
+  ]
+}

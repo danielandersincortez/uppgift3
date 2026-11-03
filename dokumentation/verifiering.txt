@@ -25,9 +25,19 @@ Tangentbord: hopplänken är första tabbstopp på startsidan.
 Fel: 0
 
 A1–A3: fyra tekniska uppgifter vid 350, 900 och 1440 px godkända via lokal HTTP-server.
-Ingen extern uppladdning eller W3C-validering har utförts enligt avgränsningen till lokal granskning.
+Ingen uppladdning till externa validatorer eller W3C-validering har utförts. Webbpublicering och livekontroll redovisas separat nedan.
 Verkliga mänskliga T1–T3 är bortvalda och inte genomförda; VG-kravet är inte uppfyllt.
 Manuell bildredigering och kontroll på fysisk mobil/med skärmläsare är inte genomförda.
 Automatiska kontroller garanterar inte full tillgänglighet eller betyg.
 
 Rapportversion 0.3: ifyllnadsrutor ersatta med text, oanvänd rutformatering borttagen och stöddokument uppdaterade. Alla kontroller ovan omkörda efter rapportredigeringen.
+
+PUBLICERINGSUPPDATERING 2026-11-03 – VERSION 0.4
+Adress: https://uppgift3gym.netlify.app/
+GitHub: https://github.com/danielandersincortez/uppgift3
+Livekontroll i Chrome 154.0.8037.98 på Windows: nio sidor och 19 unika interna resursadresser svarade HTTP 200; inga trasiga bilder.
+18 sid-/breddkombinationer vid 350 och 1440 px utan horisontellt sidöverflöde. Responsivt bildbyte fungerade.
+Ingen formulärinmatning eller inskickning i denna livekontroll.
+Netlifys tillägg skiljs från projektets egen kod. Hostinginställningar har inte ändrats.
+Detaljer: publiceringskontroll-2026-11-03.json.
+Lokal omkontroll av version 0.4: nio HTML-dokument utan fel eller varningar; 380 CSS-deklarationer accepterade; 204 lokala referenser utan saknade mål eller ankare. Tidigare layout- och tillgänglighetsresultat ovan avser de tidigare körningarna.
