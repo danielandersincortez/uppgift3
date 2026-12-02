@@ -74,7 +74,7 @@
             <a href="#bilder">Bilder</a>
           </li>
           <li>
-            <a href="#utvardering">Utvärdering mot kravspecifikationen</a>
+            <a href="#utvardering">Egen reflektion</a>
           </li>
           <li>
             <a href="#test">Användartest – tänka högt</a>
@@ -325,173 +325,36 @@
         </ul>
         <p>Startsidan använder picture-elementet för att välja mobilbilden vid skärmbredder upp till 599 px. På större skärmar visas desktopbilden. Bilderna sparas lokalt i projektet. Alt-texten är: ”En leende kvinna håller en hantel och gör tummen upp i en lugn gymmiljö.”</p>
         <p>Båda bilderna är sparade i PNG-format direkt från bildverktyget. De har inte komprimerats eller exporterats om i ett separat program. Filstorlekarna är större än för de tidigare SVG-bilderna. De äldre SVG-filerna finns kvar som underlag men visas inte längre på startsidan.</p>
-        <p>Bildbytet är genomfört, men detta är inte dokumentation av egen manuell bildredigering. Arbetssteg och filuppgifter finns i <a href="dokumentation/bildredigering.md">bilddokumentationen</a>. Läshänvisningar enligt bokens sakregister: picture på s. 148–149, bildproduktion på s. 769–798 och responsiva bilder på s. 785–788 (Niederst Robbins, 2025).</p>
-        <p>Den 30 november kontrollerades bildbytet lokalt i Chrome vid 350, 599, 600, 900 och 1440 px. Rätt bild valdes och bilderna laddades utan fel. Startsidan och rapporten hade inget horisontellt sidöverflöde i dessa vyer. Resultatet finns i <a href="dokumentation/bildkontroll-2026-11-30.json">protokollet för bildkontrollen</a>.</p>
       </section>
       <section id="utvardering">
-        <h2>
-          5. Utvärdering mot kravspecifikationen
-        </h2>
-        <p>
-          Bedömningarna gäller den aktuella lokala versionen. Delvis uppfyllda krav och återstående kontroller anges separat.
-        </p>
-        <h3>
-          Innehåll
-        </h3>
-        <dl>
-          <dt>
-            I1. Webbplatsen ska ha åtta svenska verksamhetssidor med filnamnen index, traning, gym, grupptraning, pt, priser, om-oss och kontakt.
-          </dt>
-          <dd>
-            Uppfyllt i leveransen: åtta separata HTML-filer med svenskt innehåll, svenska sidtitlar och lang="sv".
-          </dd>
-          <dt>
-            I2. Gym, gruppträning och PT ska var och en ha en egen sida med målgrupp, innehåll och information inför första besöket.
-          </dt>
-          <dd>
-            Uppfyllt: gym.html beskriver utrustning och introduktion, grupptraning.html beskriver pass och förberedelser och pt.html visar ett upplägg i tre steg.
-          </dd>
-          <dt>
-            I3. Gruppträningssidan ska innehålla minst tre passbeskrivningar och ett veckoschema med minst fem tillfällen.
-          </dt>
-          <dd>
-            Uppfyllt: tre pass och en tabell med fem återkommande exempeltillfällen.
-          </dd>
-          <dt>
-            I4. Prissidan ska visa minst tre medlemsalternativ, PT-priser, startavgift, bindnings- och uppsägningstid.
-          </dt>
-          <dd>
-            Uppfyllt: Bas, Plus och Rabatterad Bas har angivna priser och innehåll. PT, startavgift 0 kr, ingen bindningstid och en kalendermånads uppsägningstid beskrivs.
-          </dd>
-          <dt>
-            I5. Kontakt- och sidfotsinnehåll ska ange fiktiv adress samt separata öppettider för gym och reception.
-          </dt>
-          <dd>
-            Uppfyllt: kontakt.html och sidfoten visar exempeladress och tider. Fiktiv verksamhet är tydligt markerad.
-          </dd>
-          <dt>
-            I6. Startsidan ska ha bildmaterial och två separata bildversioner för mobil och desktop. Bildredigering ska dokumenteras.
-          </dt>
-          <dd>
-            Delvis uppfyllt: picture använder två lokala PNG-bilder med olika format och komposition. Manuell redigering i bildredigeringsprogram är INTE genomförd och måste kompletteras.
-          </dd>
-          <dt>
-            I7. Startsidan ska ha en väl synlig länk till rapport.html i sidfoten.
-          </dt>
-          <dd>
-            Uppfyllt: länken ”Läs projektrapporten” har ram, utfyllnad och tydlig länktext.
-          </dd>
-        </dl>
-        <h3>Funktion</h3>
-        <dl>
-          <dt>F1. Besökaren ska från varje verksamhetssida kunna nå Start, Träning, Priser, Om oss och Kontakt med ett val i huvudmenyn.</dt>
-          <dd>Samma fem huvudlänkar finns på alla åtta verksamhetssidor. Länkarna har kontrollerats lokalt. Hur lätt nya besökare hittar rätt har inte testats med deltagare.</dd>
-          <dt>F2. Besökaren ska kunna växla direkt mellan träningsöversikten, Gym, Gruppträning och PT genom den lokala menyn på dessa fyra sidor.</dt>
-          <dd>Träningsöversikten, Gym, Gruppträning och PT har en gemensam undermeny. Aktuell sida markeras och brödsmulor visar var besökaren är.</dd>
-          <dt>F3. Besökaren ska på prissidan kunna jämföra minst tre medlemsalternativ och läsa startavgift, bindningstid och uppsägningstid utan att lämna sidan.</dt>
-          <dd>Prissidan visar Bas, Plus och Rabatterad Bas, PT-priser och medlemsvillkor. Om besökare förstår villkoren behöver prövas med användartester.</dd>
-          <dt>F4. Besökaren ska på gruppträningssidan kunna hitta ett pass med tillhörande veckodag, starttid, längd och nivå.</dt>
-          <dd>Passbeskrivningar och veckoschema finns på gruppträningssidan. De visar passens innehåll, nivå, dagar, tider och längd.</dd>
-          <dt>F5. Besökaren ska på kontaktsidan kunna välja ärende, ange namn och e-post, välja träningsform och tid samt lämna datum, telefon och meddelande som frivilliga uppgifter.</dt>
-          <dd>Formulärets val och fält finns. Listalternativen Gym och 10.00–12.00 rättades och fungerade vid omkontrollen den 3 november 2026. Se A1–A3 i avsnitt 6.</dd>
-          <dt>F6. Besökaren ska vid formulärförsök få obligatoriska fält och e-postformat kontrollerade samt efter ett giltigt demoförsök kunna läsa att ingen verklig bokning har gjorts.</dt>
-          <dd>Vid den dokumenterade kontrollen stoppade webbläsaren tomma obligatoriska fält och felaktigt e-postformat. Ett giltigt försök visade demomeddelandet. Ingen verklig bokning skickas och en e-postadress kontrolleras inte mot någon mottagare.</dd>
-          <dt>F7. Besökaren ska kunna läsa huvudinnehåll och använda navigation och formulär vid 350, 600, 900 och 1440 pixels skärmbredd utan horisontell rullning av hela sidan.</dt>
-          <dd>Den tidigare kontrollen omfattade alla nio HTML-sidor vid 350, 600, 900 och 1440 px, utan att hela sidan behövde rullas i sidled. Resultatet gäller versionen vid kontrollen. Verkliga telefoner har inte testats.</dd>
-          <dt>F8. Besökaren ska kunna använda länkar och formulär med tangentbord och se vilket element som har fokus; en hopplänk ska ge tillgång till huvudinnehållet.</dt>
-          <dd>Hopplänk, fokusmarkeringar och tangentbordsstyrning finns. De har kontrollerats automatiskt. Skärmläsartest och tester med personer som använder hjälpmedel är inte genomförda.</dd>
-          <dt>F9. Besökaren ska från startsidans sidfot kunna öppna rapporten och från kontaktsidan kunna läsa gymmets och receptionens olika öppettider.</dt>
-          <dd>Rapportlänken finns i startsidans sidfot. Kontakt visar separata öppettider för gym och reception. Verksamheten, adressen och tiderna är fiktiva.</dd>
-        </dl>
-        <h3>Tekniska krav och begränsningar</h3>
-        <dl>
-          <dt>Gemensam presentation och tillåtna tekniker</dt><dd>Verksamhetssidorna använder samma CSS-fil, Grid och Flexbox. Projektets egen kod innehåller inte JavaScript eller ramverk. Rapporten har egen inbäddad CSS.</dd>
-          <dt>Bildval och bildarbete</dt><dd>Startsidan visar olika bildfiler på mobil och dator. Egen manuell redigering i bildprogram återstår.</dd>
-          <dt>Lokala länkar</dt><dd>Lokala länkar och deras mål har kontrollerats. Det är en separat kontroll från granskningen av HTML-kodens syntax.</dd>
-          <dt>Validering och användartest</dt><dd>Lokala kod- och tillgänglighetskontroller har gjorts. Officiell W3C-validering är inte genomförd. Tre mänskliga tester har valts bort; det VG-kravet är därför inte uppfyllt.</dd>
-        </dl>
-        <h3>Egen reflektion</h3>
+        <h2>5. Egen reflektion</h2>
         <p>Jag är mest nöjd med att webbplatsen känns stilren och enkel. Det stämmer med mitt mål att skapa en tydlig och välkomnande sida för personer som vill börja träna.</p>
         <p>Det finns alltid saker att förbättra. När jag får mer erfarenhet kommer jag förmodligen att se sådant som känns nybörjaraktigt, men just nu är jag väldigt nöjd med resultatet.</p>
-        <p>
-          <strong>Samlad bedömning:</strong> struktur, navigering, relevant innehåll och responsiva bildversioner är implementerade. Formulärets två felaktiga listalternativ har rättats och kontrollerats på nytt i A1–A3. Kravet på egen bildredigering och VG-kravet på tre verkliga testpersoner är ännu inte uppfyllda. Officiell validering och korrekt självständig redovisning återstår också.
-        </p>
       </section>
       <section id="test">
         <h2>
           6. Användartest – tänka högt
         </h2>
-        <h3>Tester med deltagare – inte genomförda</h3>
-        <p>Tester med andra personer valdes bort av tidsskäl den 3 november 2026. T1–T3 har därför inte genomförts. Det finns inga deltagarobservationer eller resultat från tänka-högt-tester att redovisa. VG-kravet på tre verkliga deltagare är inte uppfyllt.</p>
-        <p>Den ursprungliga planen var att låta deltagarna hitta introduktionen, jämföra priser, hitta ett lugnare gruppass och prova kontaktformuläret med påhittade uppgifter. Planen finns i <a href="dokumentation/anvandartest.md">testdokumentationen</a>. Garretts sakregister hänvisar till användartest på s. 47–48 (2011); kravet på tänka-högt-tester kommer från kursuppgiften.</p>
-        <h3>Tekniska kontroller A1–A3</h3>
-        <p>Den 3 november 2026 gjordes automatiserade kontroller i Google Chrome 154.0.8037.98 på Windows via Playwright och en lokal webbserver. A1 använde en simulerad skärmyta på 350 × 1000 px, A2 på 900 × 1000 px och A3 på 1440 × 1000 px. Inga fysiska telefoner eller deltagare användes.</p>
-        <p>Alla tre kontroller följde samma väg från startsidan. Introduktionen, priset 399 kr/mån med uppsägningsvillkor och tiderna för Mjuk rörelse gick att hitta. Detta visar att informationen fanns och gick att nå, men inte hur lätt en ny besökare förstår den.</p>
-        <p>I den första kontrollen saknades Gym och 10.00–12.00 som separata listval i formuläret. Efter rättning fungerade båda valen i alla tre bredderna. Tomma obligatoriska fält och felaktigt e-postformat stoppades. Ett försök med giltiga, påhittade uppgifter visade demomeddelandet.</p>
-        <p>Kontaktsidan hade inget horisontellt sidöverflöde i de provade bredderna. Startsidan hade hopplänken som första tabbstopp och valde dåtidens mobil- respektive desktopbild. Kontrollerna gjordes före bytet från SVG till PNG den 30 november.</p>
-        <p>Fullständiga resultat finns i <a href="dokumentation/tekniska-tester-fore-rattning-2026-11-03.json">protokollet före rättning</a> och <a href="dokumentation/tekniska-tester-2026-11-03.json">protokollet efter rättning</a>.</p>
-        <h3>Vad kontrollerna visar</h3>
-        <p>Formuläret kunde visas trots att två listalternativ var felaktigt skrivna. Därför räcker det inte att sidan ser rätt ut: både koden och funktionerna behöver kontrolleras. De automatiska kontrollerna visar att de provade vägarna fungerade vid kontrolltillfället. De visar inte hur målgruppen upplever sidan och ersätter inte mänskliga användartester.</p>
+        <h3>Tekniska kontroller</h3>
+        <p>Den 3 november 2026 gjordes automatiserade kontroller i Chrome på Windows vid simulerade bredder på 350, 900 och 1440 px. Information om introduktion, priser och gruppass gick att nå. Två felaktiga listval i formuläret rättades. Därefter fungerade valen och formulärets kontroll av obligatoriska fält och e-postformat.</p>
+        <p>Kontrollerna gjordes utan deltagare eller fysiska telefoner och före bildbytet den 30 november. De visar att de provade funktionerna fungerade, men inte hur lätt besökare förstår sidan. Detaljer finns i <a href="dokumentation/tekniska-tester-2026-11-03.json">testprotokollet</a>.</p>
       </section>
       <section id="kallor">
-        <h2>
-          Källförteckning och återstående kontroller
-        </h2>
+        <h2>Källor och slutkontroll</h2>
         <ul>
-          <li>
-            Garrett, J. J. (2011). <cite>The Elements of User Experience: User-Centered Design for the Web and Beyond</cite>. 2 uppl. New Riders. Kapitel 3–7 behandlar de fem planen. <a href="https://www.peachpit.com/store/elements-of-user-experience-user-centered-design-for-9780321683687">Förlagets bokuppgifter och innehållsförteckning</a> (hämtad 2026-11-01). Sidangivelserna i rapporten är avlästa från de tillhandahållna fotografierna av sakregistret, s. 165–172, tillhandahållna 2026-11-02. Kontrollera resonemangen mot de angivna avsnittens innehåll och bibliografiska uppgifter mot ditt exemplar.
-          </li>
-          <li>
-            Niederst Robbins, J. (2025). <cite>Learning Web Design: A Beginner’s Guide to HTML, CSS, JavaScript, and Web Graphics</cite>. 6 uppl. O’Reilly Media. <a href="https://www.oreilly.com/library/view/learning-web-design/9781098137670/">Förlagets bokuppgifter och innehållsförteckning</a> (hämtad 2026-11-01). Sidangivelser i texten är hämtade ur de tillhandahållna fotografierna av sakregistret, s. 873–892, tillhandahållna 2026-11-02. Titel- och kolofonsida ingår inte i bilderna; bekräfta upplaga och år mot ditt exemplar.
-          </li>
-          <li>
-            Linnéuniversitetet (u.å.). <cite>Webbteknik 1 – U3</cite>. <a href="https://medieteknik.lnu.se/wt1/uppgifter/3/">Uppgiftsanvisning för U3</a>. Kravunderlaget har tillsammans med rapportmallen och de allmänna examinationskraven använts vid projektgranskningen. Den tidigare konversationens uppgiftstext ingår också i underlaget. Någon förteckning över ytterligare individuellt använda föreläsningar eller laborationer finns inte dokumenterad.
-          </li>
-          <li>
-            <a href="https://medieteknik.lnu.se/wt1/om/examination/#requirements">Linnéuniversitetet: allmänna examinationskrav</a>, läst 2026-10-30. Innehåller även regler om självständigt arbete och kodvalidering.
-          </li>
-          <li>
-            Uppgiftstexten för U3 och den officiella rapportmallen utgör kravunderlag för rubriker och omfattning.
-          </li>
-          <li>
-            <a href="https://medieteknik.lnu.se/wt1/downloads/rapport.zip">Officiell rapportmall (ZIP)</a>, hämtad 2026-10-30. Rapportens sex huvudavsnitt och krav på bokreferenser, bildredigering och punktvis utvärdering följer mallen.
-          </li>
+          <li>Garrett, J. J. (2011). <cite>The Elements of User Experience: User-Centered Design for the Web and Beyond</cite>. 2 uppl. New Riders. <a href="https://www.peachpit.com/store/elements-of-user-experience-user-centered-design-for-9780321683687">Förlagets bokuppgifter</a>.</li>
+          <li>Niederst Robbins, J. (2025). <cite>Learning Web Design: A Beginner’s Guide to HTML, CSS, JavaScript, and Web Graphics</cite>. 6 uppl. O’Reilly Media. <a href="https://www.oreilly.com/library/view/learning-web-design/9781098137670/">Förlagets bokuppgifter</a>.</li>
+          <li>Linnéuniversitetet (u.å.). <a href="https://medieteknik.lnu.se/wt1/uppgifter/3/">Uppgiftsanvisning för U3</a>, <a href="https://medieteknik.lnu.se/wt1/om/examination/#requirements">examinationskrav</a> och <a href="https://medieteknik.lnu.se/wt1/downloads/rapport.zip">rapportmall</a>.</li>
         </ul>
-        <h3>Lokal kod- och tillgänglighetsgranskning 3 november 2026</h3>
-        <p>Alla nio HTML-dokument granskades med html-validate. Startsidan hade aria-label på en generell div utan namngivningsbar roll. Faktagruppen fick role="group", vilket gör det tillgängliga namnet meningsfullt. Kontaktformulärets tidigare rättade option-taggar ingår också i den kontrollerade versionen.</p>
-        <p>Axe-core 4.10.3 kördes med WCAG 2 A/AA och WCAG 2.1 A/AA vid 350 och 1440 px. Inga automatiskt identifierade överträdelser kvarstod i de provade lägena. En separat tangentbordsgenomgång använde Tab på varje sida och granskade synlig fokusmarkering. Detta är inte ett mänskligt användartest och visar inte att alla WCAG-kriterier eller alla hjälpmedel har prövats.</p>
-        <p>Vid 200 procent rottextstorlek i smala visningsytor upptäcktes horisontellt överflöde från långa ord, logotyp, kort, knappar och rapporttext. Textbrytning, minsta innehållsbredd och knappbredd justerades. Faktarutornas gridspår kan nu krympa utan att tvinga ut hela sidan. Omkontrollen omfattar 320 och 350 px med förstorad text. Det är en textstorlekskontroll i webbläsaren, inte en uppmätt ändring av webbläsarmenyns zoomreglage.</p>
-        <p>Datumfältet har fått focus-within så att fokus på dess interna datumdelar syns runt fältet. Fokus på länkar i mörka informationsytor har fått vit kontur. Veckoschemats rullningsyta har fått tabindex="0", regionroll och ett tillgängligt namn, så att tangentbordsanvändare kan nå och rulla tabellen. Platshållartext i formulär har fått uttrycklig färg och full opacitet.</p>
-        <p>Kodvalideringen avgränsades till lokala kontroller utan uppladdning till externa validatorer. Webbplatsen har därefter publicerats separat på Netlify. En nedladdad lokal Nu-validator kunde inte köras eftersom Windows programkontroll blockerade en av dess bibliotekskomponenter. Därför används de lokala kontrollverktygen ovan och inget W3C-godkännande påstås.</p>
-        <p>Axe markerade kontrasten för meddelandefältet som ofullständigt bedömd vid båda bredderna, även efter att fältet rullats fram. Detta redovisas som en verktygsbegränsning. De beräknade färgerna är #162622 för inmatad text och #53635e för platshållartext mot vit bakgrund; platshållartextens beräknade kontrast är cirka 6,34:1. En manuell kontroll med hjälpmedel återstår.</p>
-        <p>Fullständiga resultat finns i <a href="dokumentation/tillganglighet-2026-11-03.json">tillgänglighetsprotokollet</a> och <a href="dokumentation/lokal-kodkontroll-2026-11-03.json">kodkontrollprotokollet</a>. Kontrollen av den publicerade adressen redovisas nedan. Provning i andra webbläsare som kursen eventuellt kräver återstår.</p>
-        <p>Kontrollerna från den 3 november nedan gäller den tidigare versionen med SVG-bilder. Det nya bildmaterialet lades in lokalt den 30 november 2026.</p>
-        <h3>Publicering och kontroll av liveversionen</h3>
-        <p>Webbplatsen är publicerad på <a href="https://uppgift3gym.netlify.app/">https://uppgift3gym.netlify.app/</a>. Källkoden finns i <a href="https://github.com/danielandersincortez/uppgift3">projektets GitHub-repository</a>. Netlify är enligt projektförfattarens uppgifter kopplat till GitHub så att uppdateringar av main-grenen publiceras på webbplatsen. Den nya adressen ersätter den tidigare publiceringsadressen.</p>
-        <p>Livekontroll genomförd den 3 november 2026 med Google Chrome 154.0.8037.98 via Playwright på Windows. Samtliga nio HTML-sidor svarade med HTTP 200 och inga trasiga bilder observerades. De 19 unika interna resursadresser som samlades in från sidorna svarade också med HTTP 200. Kontrollen avser tillgänglighet vid kontrolltillfället, inte en garanti för framtida drifttid.</p>
-        <p>Alla nio sidor kontrollerades vid simulerade bredder på 350 och 1440 px, totalt 18 sid- och breddkombinationer. Inget horisontellt sidöverflöde observerades. Startsidan valde traning-mobil.svg vid 350 px och traning-desktop.svg vid 1440 px. Kontaktformulärets kontroller hade etiketter, fyra obligatoriska fält och GET som metod med kontakt.html#form-demo som mål. Formuläret fylldes inte i eller skickades i denna livekontroll; den tidigare lokala funktionsprovningen redovisas i A1–A3. Projektförfattaren har även uppgett att vanlig användning och formuläret fungerade på den tidigare publiceringsadressen, men webbläsare och enhet för den provningen har inte dokumenterats.</p>
-        <p>Projektets egna HTML-filer innehåller inga script-element och webbplatsens grundfunktioner bygger på HTML och CSS. I den levererade liveversionen lägger Netlify till ett eget skript för sin värdtjänst samt en kodkommentar och en synlig Powered by Netlify-knapp. Det är därför viktigt att skilja projektfilerna från värdtjänstens tillägg. Netlify är enligt projektförfattaren rekommenderat av kursen; tillägget är i sig inte tillräckligt underlag för att fastslå att kursens krav på den egna koden är brutet. Något uttryckligt undantag eller slutligt betygsbesked från kursansvarig redovisas inte här.</p>
-        <p>Resultaten finns i <a href="dokumentation/publiceringskontroll-2026-11-03.json">protokollet för publiceringskontrollen</a>. Kontrollen gjordes före denna uppdatering av rapportens adressuppgifter. Den är en teknisk kontroll i en webbläsare och ersätter inte mänskliga användartester, fysisk mobilprovning, skärmläsarprovning eller kodvalidering.</p>
-        <h3>
-          Validering och slutkontroll
-        </h3>
-        <ul>
-          <li>
-            Lokal fil-, länk- och layoutkontroll: se <a href="dokumentation/verifiering.txt">verifiering.txt</a>.
-          </li>
-          <li>
-            Lokal HTML-granskning 2026-11-03: html-validate 10.0.0 med regeluppsättningen html-validate:standard. Alla nio HTML-filer kontrolleras; efter rättning av aria-label på startsidans faktagrupp rapporteras inga fel eller varningar. Detta är inte ett resultat från W3C:s onlinetjänst. Läshänvisning: Niederst Robbins (2025, s. 71–72), validering av HTML-dokument enligt sakregistret.
-          </li>
-          <li>
-            Lokal CSS-granskning 2026-11-03: css-tree 3.1.0 för syntax och deklarationsvärden, kompletterat med CSS.supports i Chrome för samtliga deklarationer i css/style.css och rapportens inbäddade CSS. Inga syntaxfel eller avvisade deklarationer hittades. Verktygets värdegrammatik har begränsningar för min och clamp; dessa och CSS-variabler kontrollerades därför också i webbläsaren. Resultatet ersätter inte kursens eventuella krav på W3C-validering.
-          </li>
-          <li>
-            Lokal slutkontroll 2026-11-03: automatiserad tangentbordsgenomgång, axe-core, simulerade visningsytor och 200 procent rottextstorlek. Verklig mobil, skärmläsare och bildredigering är inte genomförda; mänskliga användartester har valts bort.
-          </li>
-          <li>
-            Publiceringsstatus: webbplatsen är publicerad på https://uppgift3gym.netlify.app/. Teknisk livekontroll av nio sidor genomfördes den 3 november 2026 och redovisas ovan.
-          </li>
-        </ul>
+        <p>Böckernas sidnummer är hämtade från fotografier av sakregistren. De angivna boksidorna och upplagorna behöver fortfarande kontrolleras mot böckerna.</p>
+        <h3>Kod och tillgänglighet</h3>
+        <p>Vid den lokala granskningen den 3 november 2026 hittades inga kvarvarande HTML-fel eller CSS-syntaxfel med de använda verktygen. Tangentbordsfokus, textbrytning och formulärets läsbarhet förbättrades. Förstorad text kontrollerades också.</p>
+        <p>Den automatiska tillgänglighetskontrollen gav inga konstaterade överträdelser i de provade vyerna, men kunde inte bedöma meddelandefältets kontrast fullständigt. Det är ingen garanti för full tillgänglighet. Officiell W3C-validering, skärmläsartest och egen manuell bildredigering återstår.</p>
+        <p>Resultat finns i <a href="dokumentation/lokal-kodkontroll-2026-11-03.json">kodprotokollet</a>, <a href="dokumentation/tillganglighet-2026-11-03.json">tillgänglighetsprotokollet</a> och <a href="dokumentation/verifiering.txt">länkkontrollen</a>.</p>
+        <h3>Publicering</h3>
+        <p>Webbplatsen finns på <a href="https://uppgift3gym.netlify.app/">uppgift3gym.netlify.app</a> och koden på <a href="https://github.com/danielandersincortez/uppgift3">GitHub</a>. Netlify är kopplat till GitHub för automatisk publicering.</p>
+        <p>Vid kontrollen den 3 november 2026 laddades alla nio sidor och de kontrollerade resurserna utan fel. Sidorna kontrollerades vid 350 och 1440 px utan sidöverflöde. Formuläret skickades inte i livekontrollen. Resultatet gäller versionen före det nya bildmaterialet och finns i <a href="dokumentation/publiceringskontroll-2026-11-03.json">publiceringsprotokollet</a>.</p>
+        <p>Projektets egen kod använder HTML och CSS utan JavaScript. Netlify lade vid livekontrollen till ett eget skript och en märkesknapp. Enligt kursens rekommendation används Netlify för publicering.</p>
       </section>
       <footer>
         <a href="index.html">← Till ActiveZone</a>
