@@ -52,8 +52,8 @@
           <strong>Författare:</strong> Daniel Andersin Cortez.<br>
           <strong>Lärosäte och utbildning:</strong> Linnéuniversitetet (LNU), Webbprogrammerare.<br>
           <strong>Kurs:</strong> 1ME321 Webbteknik.<br>
-          <strong>Rapportutkast uppdaterat:</strong> 3 november 2026.<br>
-          <strong>Version:</strong> 0.4. Uppgift: U3.
+          <strong>Rapportutkast uppdaterat:</strong> 30 november 2026.<br>
+          <strong>Version:</strong> 0.6. Uppgift: U3.
         </p>
       </header>
       <nav aria-label="Rapportens innehåll">
@@ -85,64 +85,30 @@
         </ol>
       </nav>
       <section id="syfte">
-        <h2>
-          1. Syfte och målgrupp
-        </h2>
-        <h3>
-          Beställare och verksamhetsmål
-        </h3>
-        <p>
-          Den fiktiva beställaren är ActiveZone, ett lokalt träningscenter med gym, gruppträning och personlig träning. Webbplatsens syfte är att hjälpa nya besökare att förstå utbudet, jämföra kostnader och planera ett första besök. Den ska också hjälpa befintliga medlemmar att snabbt hitta schema och öppettider. Ett konkret verksamhetsmål i konceptet är fler relevanta önskemål om provträning. Ingen faktisk konvertering mäts i den statiska demon.
-        </p>
-        <h3>
-          Målgruppsanalys
-        </h3>
-        <p>
-          Primär målgrupp är vuxna nybörjare och personer som återupptar sin träning. De antas vilja veta vad som passar deras nivå, vad ett medlemskap kostar och hur första besöket går till. Sekundär målgrupp är vana motionärer och befintliga medlemmar som vill jämföra alternativ, se pass och hitta öppettider. Studenter och äldre vuxna behöver tydliga rabattvillkor. Webbplatsen behöver fungera även för personer som navigerar med tangentbord eller läser på liten mobilskärm.
-        </p>
-        <p>
-          Analysen är en uppsättning designantaganden, inte resultat från intervjuer eller en genomförd enkät. Ålder eller träningsvana används inte som enda mått på digital förmåga.
-        </p>
-        <p>Målgruppens uppgifter kan beskrivas med tre användningssituationer. En nybörjare besöker sidan i mobilen och behöver förstå om det finns en trygg introduktion. En motionär jämför gym och gruppträning och behöver kunna väga innehåll mot månadskostnad. En befintlig medlem vill snabbt hitta ett pass eller kontrollera när receptionen är bemannad. Situationerna är konstruerade analysverktyg; de är inte dokumenterade intervjuresultat eller verkliga deltagarprofiler.</p>
-        <p>För den första situationen är begriplighet och tydliga nästa steg centrala. För jämförelsen behövs priser och villkor nära varandra. För återkommande besök behöver schema och öppettider kunna hittas utan att läsa all marknadsföring. Därför kombinerar konceptet förklarande innehåll med korta faktapartier och återkommande kontaktvägar. Antagandena behöver prövas i användartesterna i avsnitt 6.</p>
-        <p>Verksamhetsmålet och användarens mål behöver följas åt. Ett kontaktönskemål är bara relevant om besökaren först har förstått erbjudandet. Projektet prioriterar därför information om nivå, kostnad och första besök framför att upprepa uppmaningar att bli medlem. I en verklig verksamhet skulle antal genomförda kontaktönskemål kunna följas upp, men demon innehåller ingen sådan mätning.</p>
-        <h3>
-          Användarnas behov
-        </h3>
-        <ul>
-          <li>
-            Se skillnaden mellan gym, gruppträning och PT utan att kunna branschens begrepp.
-          </li>
-          <li>
-            Veta om träningen passar nybörjare och vilket stöd som ingår.
-          </li>
-          <li>
-            Jämföra månadskostnad, tillval och uppsägningstid.
-          </li>
-          <li>
-            Hitta gruppass med dag, tid, längd och nivå.
-          </li>
-          <li>
-            Hitta gymmets respektive receptionens öppettider.
-          </li>
-          <li>
-            Förstå hur en första introduktion går till och vad man ska ta med.
-          </li>
-          <li>
-            Hitta kontaktvägen och kunna ange önskemål om träningsform.
-          </li>
-          <li>
-            Kunna använda navigation och formulär på mobil och med tangentbord.
-          </li>
-        </ul>
-        <p>Analysens resultat är att nybörjarens frågor om stöd, träningsnivå och kostnad ska prioriteras, samtidigt som återkommande besökare behöver en kort väg till schema och öppettider. Därför finns introduktion på gymsidan, jämförbara medlemsalternativ på prissidan och ett veckoschema på gruppträningssidan. Slutsatserna är härledda ur den fiktiva verksamhetens erbjudande och de beskrivna användningssituationerna. De är ännu inte bekräftade genom undersökningar med målgruppen.</p>
+        <h2>1. Syfte och målgrupp</h2>
+        <h3>Val av verksamhet och syfte</h3>
+        <p>Jag valde att skapa en webbplats för det fiktiva träningscentret ActiveZone eftersom jag själv letar efter ett gym för att börja träna. Besökarna ska kunna hitta aktiviteter och gruppträning där de också kan lära känna andra.</p>
+        <h3>Målgrupp</h3>
+        <p>Webbplatsen riktar sig till motionärer och nybörjare som vill komma igång med träning. Jag befinner mig själv i den situationen och kan därför relatera till målgruppen.</p>
+        <h3>Information som är viktig för målgruppen</h3>
+        <p>När jag letar efter ett gym är läget, öppettiderna, träningsformerna och utrustningen viktigast för mig. Med tillgänglighet menar jag var gymmet ligger, hur långt det är dit och vad som finns i närheten. Jag vill också veta om gymmet har generösa öppettider, kanske dygnet runt, så att det går att hitta en tid som passar. Därför vill jag att besökarna enkelt ska kunna hitta den informationen på webbplatsen.</p>
+        <p>Beskrivningen utgår från mina egna erfarenheter och tankar. Jag har inte undersökt målgruppens behov genom intervjuer eller enkäter.</p>
       </section>
       <section id="krav">
         <h2>
           2. Kravspecifikation
         </h2>
         <p>
-          Kraven nedan beskriver konceptets avsedda resultat och är mätbara. Kravlistan används som underlag för den punktvisa utvärderingen i avsnitt 5.
+          Jag vill att sidorna ska ha tydliga namn så att besökaren lätt hittar det som söks. Som nybörjare kan det kännas överväldigande att välja gym och träningsform. Därför är tydlighet viktigt.
+        </p>
+        <p>
+          Besökaren ska kunna jämföra träningsformerna och se vad som lockar mest. Priserna ska vara tydliga så att det går att jämföra alternativen utifrån den egna budgeten. Gymmets läge och öppettider ska finnas på kontaktsidan och information om utrustningen på gymsidan.
+        </p>
+        <p>
+          Kontaktformuläret ska ge möjlighet att ställa frågor som inte besvaras på webbplatsen och lämna önskemål om en tid för att exempelvis prova personlig träning. I detta projekt är formuläret en demo. Inga frågor skickas och inga verkliga tider bokas.
+        </p>
+        <p>
+          Kravlistan nedan används för att kontrollera innehållet och funktionerna i avsnitt 5.
         </p>
         <h3>
           Innehåll
@@ -184,7 +150,8 @@
           <li><strong>F8.</strong> Besökaren ska kunna använda länkar och formulär med tangentbord och se vilket element som har fokus; en hopplänk ska ge tillgång till huvudinnehållet.</li>
           <li><strong>F9.</strong> Besökaren ska från startsidans sidfot kunna öppna rapporten och från kontaktsidan kunna läsa gymmets och receptionens olika öppettider.</li>
         </ul>
-        <p>Tekniska krav och arbetskrav kontrolleras separat från besökarens funktioner: åtta verksamhetssidor med gemensam extern CSS; layout med Grid och Flexbox; inga skript eller ramverk; fungerande fil- och fragmentlänkar; bildbyte med picture; faktisk bildredigering; officiell HTML- och CSS-validering samt tre verkliga tänka-högt-tester för VG. De sistnämnda arbetsmomenten blir inte uppfyllda enbart genom att beskrivas i rapporten.</p>
+        <p>Webbplatsen ska ha åtta sidor som använder en gemensam CSS-fil. Layouten ska använda Grid och Flexbox och fungera på både mobil och dator. Länkarna ska fungera och startsidan ska visa olika bilder för mobil och dator med picture-elementet. Projektet ska byggas med HTML och CSS utan JavaScript eller ramverk.</p>
+        <p>I uppgiften ingår också bildredigering och validering av HTML och CSS. För VG krävs dessutom tre tänka-högt-tester med verkliga personer. Vad som har genomförts redovisas i avsnitten om bilder, utvärdering och användartester.</p>
       </section>
 
       <section id="arbete">
@@ -207,22 +174,14 @@
           Plan 1 – Strategi
         </h3>
         <p>Modellreferens: Garrett (2011), kapitel 3: verksamhetsmål s. 37–38, framgångsmått s. 39–41 samt användarbehov och användarundersökningar s. 42–49. Sidangivelser enligt det tillhandahållna sakregistret.</p>
-        <p>
-          Verksamhetsmålet är att hjälpa besökaren att ta ett första steg till träning. Användarens osäkerhet om nivå, pris och introduktion möts med en trygg ton, tidig prisinformation och en tydlig väg till provträning. Det förklarar varför startsidan prioriterar ett enkelt budskap och två val: prova eller utforska.
-        </p>
-        <p>Målgruppsanalysen togs fram genom att koppla den fiktiva verksamhetens tre träningsformer till besökarens sannolika frågor före ett första besök. Frågorna grupperades i behov av trygg introduktion, jämförelse av utbud och pris samt praktisk besöksinformation. Därefter formulerades de tre konstruerade användningssituationerna i avsnitt 1. Arbetssättet är en antagandebaserad analys; det omfattar inga intervjuer, enkäter eller verifierad egen läsning av de angivna bokavsnitten. Garrett-hänvisningarna anger relevanta läsavsnitt enligt det fotograferade sakregistret.</p>
-        <p>Strategiplanets betydelse syns i vilka frågor som får utrymme. Besökaren ska kunna förstå träningsformerna innan hen förväntas välja ett medlemskap. Nybörjarinformation minskar behovet av förkunskaper, medan tydliga villkor ger ett mer informerat beslut. Konceptets ton försöker signalera att olika erfarenhetsnivåer är välkomna. Detta är en designavsikt och ska inte beskrivas som en påvisad psykologisk effekt.</p>
-        <p>Som föreslagna utvärderingsmått används om testdeltagaren hittar introduktionen, kan välja ett medlemskap för gym och gruppträning samt förstår formulärets demostatus. Utfall registreras som klar utan hjälp, klar med hjälp eller inte klar. Måtten gör det möjligt att koppla ett observerat problem till ett användarbehov. Några verkliga utfall finns ännu inte.</p>
+        <p>Målet är att hjälpa besökaren att komma igång med träning. Därför visar startsidan ett enkelt budskap och en tydlig väg till att prova på.</p>
+        <p>Mitt val av målgrupp utgår från att jag själv letar efter ett gym och vill börja träna. Jag vill hitta information om läge, öppettider, träningsformer och utrustning. Gruppträning är också intressant som ett sätt att lära känna andra. Jag har inte gjort intervjuer eller enkäter med målgruppen.</p>
         <h3>
           Plan 2 – Omfattning
         </h3>
         <p>Modellreferens: Garrett (2011), kapitel 4: avgränsning s. 58–59, kravdefinition s. 65–68, funktionsspecifikationer s. 68–71 och innehållskrav s. 71–74. Sidangivelser enligt det tillhandahållna sakregistret.</p>
-        <p>
-          Innehållet avgränsas till tre träningsformer, medlemskap, organisation och kontakt. Krav I1–I7 beskriver innehållet och F1–F9 beskriver vad besökaren ska kunna göra. Tekniska krav och arbetskrav följs upp separat. Inloggning, betalning och verklig bokning ingår inte i uppgiften. Formuläret har flera sorters inmatning och lokal HTML-validering. Ett explicit demomeddelande hanterar förväntningen om vad som händer vid test.
-        </p>
-        <p>Avgränsningen motiveras av projektets uppgift att presentera information med HTML och CSS. Åtta verksamhetssidor ger utrymme för både överblick och fördjupning utan att samma träningsbeskrivning behöver upprepas på varje sida. Kontaktformuläret visar inmatning, gruppering och webbläsarens validering. En verklig bokningsfunktion skulle också behöva hantera lediga tider, mottagning av uppgifter och bekräftelser. Eftersom dessa delar saknas presenteras formuläret uttryckligen som en demo. Prioriteringen gör projektets funktioner möjliga att kontrollera lokalt och begränsar risken att besökaren tror att ett medlemskap eller en bokning har registrerats.</p>
-        <p>Omfattningen bygger på att varje sida ska besvara en tydlig huvudfråga. Startsidan introducerar erbjudandet, träningsöversikten hjälper besökaren att välja väg och undersidorna ger fördjupning. Prissidan samlar kostnader och villkor. Om oss förklarar den fiktiva organisationens inriktning, medan Kontakt samlar praktisk besöksinformation och demoförfrågan. Rapporten är ett separat kursdokument och räknas inte som en av de åtta verksamhetssidorna.</p>
-        <p>Avgränsningen innebär att medlemsregister, betalning, inloggning och kapacitetsstyrd passbokning saknas. Det passar projektets statiska HTML- och CSS-format. Samtidigt måste gränsen vara begriplig för besökaren: ett önskat datum är inte en bekräftad tid. Den tydliga demotexten och formulärets avslutande meddelande förklarar den skillnaden. Om projektet senare skulle bli en verklig tjänst behövs mottagning, lagring och hantering av förfrågningar som ett separat utvecklingsarbete.</p>
+        <p>Webbplatsen har åtta verksamhetssidor med information om träning, medlemskap, gymmet och kontakt. Rapporten är ett separat kursdokument. Innehållskraven I1–I7 och funktionskraven F1–F9 beskriver vad sidorna ska innehålla och vad besökaren ska kunna göra.</p>
+        <p>Inloggning, betalning och verklig bokning ingår inte. Kontaktformuläret är en demo där besökaren kan prova att fylla i uppgifter. Webbläsaren kontrollerar obligatoriska fält och e-postformat. Ett meddelande förklarar att ingen riktig bokning görs.</p>
         <h3>
           Plan 3 – Struktur
         </h3>
@@ -263,13 +222,9 @@
             </ul>
           </li>
         </ul>
-        <p>
-          Huvudmenyn ger global navigation. Träningsavdelningens lokala meny länkar till översikten och de tre undersidorna. Brödsmulor visar vägen från startsidan till aktuell sida. Menyerna har olika tillgängliga namn så att de kan skiljas åt. Läshänvisning: Garrett (2011, s. 120–121) för global navigation och s. 121 för lokal navigation, enligt sakregistret.
-        </p>
-        <p>Strukturarbetet utgick från innehållsförteckningen och frågan om vilka sidor som behövs oavsett träningsform. Priser och Kontakt placerades därför i den globala navigationen, medan Gym, Gruppträning och PT samlades under Träning och fick en gemensam lokal meny. Sidkartan ovan dokumenterar denna struktur. De tänkta flödena kontrollerades mot sidornas faktiska länkar. Det finns inget underlag för genomförd kortsortering med användare; indelningen är ett designbeslut som senare har kontrollerats tekniskt.</p>
-        <p>Strukturen kombinerar en hierarkisk indelning med länkar mellan innehåll som hör ihop. Gym, gruppträning och PT är syskon i samma träningsavdelning. Priser och kontakt är egna huvudområden eftersom de är relevanta oavsett träningsform. Sidornas filer ligger i samma mapp; hierarkin uttrycks genom menyer och brödsmulor och behöver inte motsvara en fysisk mapphierarki.</p>
-        <p>Ett typiskt flöde är Start → Träning → Gym → Priser → Kontakt. Ett annat är Start → Gruppträning → schema → Kontakt. Flödena är tänkta användarvägar, inte uppmätta beteenden. Tydliga svenska menynamn ska minska behovet av att gissa vad en sida innehåller. PT förklaras som personlig träning i innehållet så att en besökare inte behöver känna till förkortningen.</p>
-        <p>Den globala menyn ger åtkomst till huvudområdena, den lokala menyn ger jämförelser inom träningsavdelningen och innehållslänkar ger nästa steg i sammanhanget. Brödsmulorna visar relationen mellan sidorna. Dessa navigationsformer har olika uppgifter och kompletterar därför varandra. Rapportlänken ligger i sidfoten eftersom den hör till kursredovisningen och inte till en träningskunds huvudsakliga uppgifter.</p>
+        <p>Huvudmenyn länkar till Start, Träning, Priser, Om oss och Kontakt. Inom Träning finns en extra meny för Gym, Gruppträning och PT. Brödsmulorna visar var i webbplatsen besökaren befinner sig. Rapportlänken ligger i sidfoten.</p>
+        <p>Besökaren kan till exempel gå från Start till Träning, vidare till Gym och sedan till Priser eller Kontakt. Det är en tänkt väg genom sidan, inte ett resultat från användartester. Indelningen har inte prövats med kortsortering eller andra målgruppsundersökningar.</p>
+        <p>Läshänvisning enligt sakregistret: Garrett (2011), huvudmeny/global navigation s. 120–121 och lokal navigation s. 121.</p>
         <h3>
           Plan 4 – Skelett
         </h3>
@@ -331,76 +286,47 @@
             </figcaption>
           </figure>
         </div>
-        <p>
-          Grid och flexbox skapar kolumner där det finns utrymme. Brytpunkterna 600 och 900 px styr kort, formulärfält och tvåkolumnslayout. Menyn förblir synlig och radbryts även utan JavaScript. Hopplänk, rubriker, synligt fokus och riktiga formuläretiketter stödjer tangentbordsanvändning.
-        </p>
-        <p>Gränssnittet ordnades så att navigationen kommer före huvudrubriken och fördjupande innehåll följer efter introduktionen. De förenklade skisserna ovan sammanfattar den aktuella sidordningen i bred och smal vy. Ingen separat, daterad skiss från tiden före kodningen finns i leveransen. Vid lokal granskning kontrollerades att kolumner kan läggas efter varandra vid 350 px, att huvudmenyn fortfarande går att använda och att formulärets etiketter följer med sina fält. Schemats rullningsyta gjordes även nåbar med tangentbord. Dessa ändringar förbättrar den tekniska åtkomsten men visar inte hur lätt en ny besökare förstår gränssnittet.</p>
-        <p>Skelettet bestämmer informationsordningen innan detaljer som färg och rundade hörn får betydelse. Återkommande sidhuvud och sidfot skapar igenkänning. Rubrik och ingress förklarar sidans ämne, och kort eller sektioner delar upp innehållet i läsbara delar. På en smal skärm följer delarna efter varandra. När utrymmet ökar kan kompletterande fakta ligga bredvid huvudtexten.</p>
-        <p>Formuläret delas in i ärende, kontaktuppgifter och meddelande med fieldset och legend. Synliga etiketter beskriver fälten, medan stjärna och förklarande text anger obligatoriska uppgifter. Radioknappar används för ett val inom en grupp, kryssrutor för självständiga val och textarea för ett längre meddelande. Frivilligt datum och telefon begränsar mängden information som måste anges. Listalternativet Jag är osäker ger plats för besökare som ännu inte valt träningsform.</p>
-        <p>Webbläsarens egna kontroller används för obligatoriska fält och e-postformat. Det ger grundläggande återkoppling utan JavaScript, men felmeddelandets formulering och presentation kan skilja sig mellan webbläsare. De förenklade wireframes som visas här beskriver den levererade layoutprincipen i efterhand; de är inte bevis på att en skissfas genomfördes före kodningen.</p>
+        <p>Grid och Flexbox placerar innehåll bredvid varandra när det finns plats. Vid mindre skärmbredder läggs innehållet under varandra. Layouten ändras vid 600 och 900 px. Menyn är alltid synlig och kan delas upp på flera rader.</p>
+        <p>Skisserna ovan visar hur den färdiga webbplatsen är uppbyggd. De har gjorts i efterhand och är inte skisser från tiden före kodningen.</p>
+        <p>Formuläret är uppdelat i ärende, kontaktuppgifter och meddelande. Varje fält har en synlig etikett. Obligatoriska uppgifter markeras och förklaras. Alternativet ”Jag är osäker” finns för den som inte valt träningsform.</p>
+        <p>Hopplänk och synliga fokusmarkeringar hjälper den som använder tangentbord. Schemat kan också nås och rullas med tangentbord. Dessa funktioner har kontrollerats tekniskt, men inte testats med deltagare.</p>
         <h3>
           Plan 5 – Yta
         </h3>
         <p>Modellreferens: Garrett (2011), kapitel 7: ytans utformning s. 134, kontrast s. 139–143, konsekvens s. 143–144 samt färgpalett och typografi s. 145–148. Sidangivelser enligt det tillhandahållna sakregistret.</p>
-        <p>
-          Varmt ljus bakgrund, mörkgrön text och orange handlingsknappar ger en lugn men energisk identitet. Ljusgröna faktaytor samlar kompletterande information. Systemtypsnitt gör webbplatsen oberoende av externa typsnitt. Stor rubrik och kort ingress skapar hierarki; understrukna textlänkar och markerade menyer gör navigeringen tydlig även utan enbart färg.
-        </p>
-        <p>
-          Startsidan använder en träningsillustration. Med picture byts bildkomposition vid 599 px för att ge mer plats åt personen i en smal vy. Inga animationer krävs och reducerad rörelse respekteras för mjuk rullning.
-        </p>
-        <p>Den visuella utformningen använder samma färger, typsnitt och kortprinciper på verksamhetssidorna för att skapa igenkänning. Orange markerar nästa handling, medan mörkgrönt samlar navigation och större informationsytor. De konkreta ändringarna efter teknisk granskning omfattar vit fokusmarkering på mörka ytor, tydligare färg för formulärets platshållartext och textbrytning i långa rubriker och knappar. Ändringarna motiveras av observerade kontrast- och överflödesproblem i den lokala kontrollen, inte av deltagaråsikter. Bildkompositionerna för mobil och desktop är olika kodskapade SVG-filer. Någon separat manuell bildredigering har inte dokumenterats.</p>
-        <p>Ytans färgpalett består bland annat av ljus bakgrund (#f5f4ee), mörk text (#162622), mörkgröna ytor (#122b24), ljusgrönt (#dce9bd) och orange (#fb763e). Orange används för handlingar och mindre accentytor. Större informationsytor hålls lugnare för att långa texter ska vara lättare att följa. Kontrast har granskats lokalt med axe-core och kompletterande beräkning av utvalda färgpar. Brödtext #162622 mot #f5f4ee ger cirka 14,28:1, sekundär text #53635e mot vitt cirka 6,34:1 och knapptext #14241f mot #fb763e cirka 5,96:1. Fokus på mörka informationsytor har fått vit kontur eftersom den tidigare orange konturen gav för låg kontrast mot mörkgrönt. Kontrollerna är inte en fullständig tillgänglighetscertifiering.</p>
-        <p>Arial med reservtypsnitt används för att ge ett konsekvent uttryck utan externa typsnittsfiler. Rubrikstorlekar anpassas med clamp så att de kan växa mellan angivna gränser. Innehållsbredd, radavstånd och mellanrum ska hjälpa läsaren att urskilja rubriker, brödtext, fakta och nästa steg. Fokusmarkeringen gör tangentbordspositionen synlig. Aktuell sida markeras dessutom med aria-current i navigationen.</p>
-        <p>Responsiva bilder är både en layoutfråga och en innehållsfråga. Mobilbilden har en egen komposition som koncentrerar motivet för en smal yta, medan desktopbilden ger större utrymme åt gymmiljön. HTML-elementet picture väljer fil efter mediefrågan. CSS anpassar sedan den valda bildens visningsstorlek. Kombinationen skiljer bildval från bildskalning. Den manuella bearbetning som kursen kräver återstår trots att bildbytet är implementerat.</p>
-        <p>En möjlig svaghet i konceptet är att en synlig, radbruten huvudmeny tar mer höjd på en liten mobil. Valet gör alla huvudlänkar tillgängliga utan en menyfunktion som kräver skript. Om användartester visar att menyn gör det svårt att nå innehållet behöver ordning, avstånd och gruppering omprövas. På motsvarande sätt behöver de stora rubrikerna prövas med längre text och förstoring. Dessa punkter är identifierade granskningsfrågor, inte observerade användarproblem.</p>
+        <p>Jag ville att webbplatsen skulle ha ett modernt men enkelt utseende som gör att besökaren vill titta vidare. Som nybörjare kan det kännas överväldigande att välja gym. Därför ville jag att sidan skulle vara tydlig och att det skulle vara lätt att hitta det man söker.</p>
+        <p>Jag valde enkla färger med tydliga kontraster för att göra sidan lätt att läsa. Bakgrunden är ljus och bannern är mörkgrön. Den aktuella sidan markeras i menyn så att besökaren lättare kan se var den befinner sig. Samma färger och utseende återkommer på de olika sidorna.</p>
+        <p>Startsidan börjar med en motiverande text och visar sedan direkt möjligheten att prova på gratis. Jag tänkte att det kan vara intressant för nya besökare som vill komma igång och känna efter om gymmet passar dem.</p>
+        <p>Bilden ska också kännas välkomnande. Jag ville visa en person med vanlig kroppsbyggnad som ser ut att må bra av träningen. Den nya bilden visar en leende kvinna med en hantel och tummen upp. Hur bilden togs fram beskrivs i avsnitt 4.</p>
+        <p>På mobilen visas en stående bild och på större skärmar en bredare variant. Menyn är synlig även på små skärmar och kan delas upp på flera rader. Jag vill att både bilderna och layouten ska fungera på mobil och dator.</p>
         <h3>
           Genomförande och iteration
         </h3>
+        <p>Jag började med att undersöka andra gyms webbplatser, bland annat <a href="https://se.fitness24seven.com/">Fitness24Seven</a> och <a href="https://studioaktiverum.se/">Studio Aktiverum</a>. Jag valde att göra startsidan så enkel som möjligt, med tydlig information. Inspirationssidorna hade liknande menyer, och jag tyckte att det var ett tydligt upplägg att utgå från. På min egen sida försökte jag göra menyn ännu tydligare. Jag tänkte också att besökare som har tittat på andra gyms webbplatser skulle kunna känna igen sig och lättare hitta rätt.</p>
+        <p>Jag upplevde att båda sidorna hade stora mörka ytor, vilket gav ett lite dystert intryck. Därför valde jag en ljus bakgrund med mörkgröna detaljer. Jag ville att sidan skulle kännas välkomnande och vara lätt att läsa.</p>
         <p>
           Webbplatsen består av statiska HTML- och CSS-filer utan ramverk eller JavaScript i webbplatsen. Gemensamma komponenter återkommer i alla sidor. Länkar och resurser kontrolleras lokalt; layout och formulär granskas separat. Dessa tekniska kontroller utgör inte användartest med människor.
         </p>
-        <p>Den dokumenterade leveransen består av separata HTML-filer och en delad stilmall. Gemensamma delar finns upprepade i sidornas HTML. Det gör projektet lätt att öppna lokalt, men innebär att en framtida ändring av huvudmenyn behöver genomföras konsekvent på åtta ställen. Den gemensamma CSS-filen samlar däremot typografi, färger, kort, menyer och formulärutseende i ett dokument.</p>
-        <p>Tidigare tekniska kontroller har omfattat lokala länkmål, resurser, bildval, dokumentbredd och grundläggande formulärbeteende. Dokumentationen visar kontroller vid 350, 600, 900 och 1440 px. Dessa är tekniska kontroller av den dåvarande versionen och inte observationer av målgruppens beteende. Vid denna rapportutökning 2026-11-03 har funktionskraven omformulerats till användaruppgifter och utvärderingen synkroniserats med samma kravtexter.</p>
-        <p>Källgranskningen av kontakt.html upptäckte samtidigt att två listalternativ saknar öppnande option-tagg. Webbläsaren kan försöka reparera felaktig HTML, vilket gör att ett ytligt formulärtest inte bevisar giltig uppmärkning. Listorna rättades 2026-11-03 och kontrollerades på nytt vid 350, 900 och 1440 px via en lokal HTTP-server. Gym och 10.00–12.00 finns nu som separata alternativ och deras värden följde med demoförsöket. Extern W3C-validering är inte genomförd; lokala kontroller redovisas under Validering och slutkontroll. Händelsen behöver hållas åtskild från framtida problem som observeras i mänskliga användartester.</p>
-        <p>Den dokumenterade arbetsloggen omfattar följande moment: den 30 oktober 2026 hämtades rapportmallen och projektets upplägg utformades utifrån de tillgängliga kraven; den 1 november rensades HTML, CSS och SVG från kodkommentarer; den 2 november kompletterades bokhänvisningarna med sidnummer från de tillhandahållna registerbilderna; den 3 november utökades rapporten, formulärets två listfel rättades och lokala kontroller av länkar, layout, tangentbordsfokus, textförstoring och kod genomfördes. Samma dag valdes mänskliga tester bort av tidsskäl.</p>
+        <p>Det svåraste var att hålla webbplatsens utseende enhetligt och få den att kännas professionell. Jag ville att sidorna skulle hänga ihop och ge ett genomarbetat intryck, även om det är en av mina första webbplatser. Därför använde jag samma färger, typsnitt, meny och knappar på alla sidor.</p>
+        <p>Sidornas gemensamma utseende styrs av samma CSS-fil. Menyn finns i varje sidas HTML, så ändringar av den behöver göras på alla berörda sidor.</p>
+        <p>Den 3 november 2026 rättades två listalternativ i kontaktformuläret: Gym och 10.00–12.00. De saknade öppnande option-taggar och kunde därför inte väljas som egna alternativ. Efter rättningen kontrollerades formuläret igen. Resultaten finns i avsnitt 6.</p>
+        <p>Lokala kontroller har också gjorts av länkar, layout, tangentbordsfokus och textförstoring. Kontrollerna beskrivs längre ned i rapporten. De ersätter inte användartester med människor eller officiell W3C-validering.</p>
       </section>
       <section id="bilder">
-        <h2>
-          4. Bilder
-        </h2>
-        <p>
-          Alla levererade bilder är lokala SVG-filer som skapats för webbplatsen. Inga externa fotografier eller bilder av verkliga personer används. Ingen manuell redigering i ett bildredigeringsprogram är dokumenterad. Som läshänvisning för eget fortsatt bildarbete anger registret bildproduktion på s. 769–798, optimering på s. 773–784 och verktyg och tekniker på s. 789–793 (Niederst Robbins, 2025).
-        </p>
+        <h2>4. Bilder</h2>
+        <p>När jag granskade den tidigare bilden såg jag att shortsen och fötterna inte såg naturliga ut. Jag ville därför byta till ett enklare motiv som passar målgruppen bättre.</p>
+        <p>Jag ville visa en person med vanlig kroppsbyggnad som ser ut att må bra av att träna. Bilden skulle kännas välkomnande och inte fokusera på stora muskler eller en viss kroppsstorlek. Jag valde en bild av en leende kvinna med en hantel i ena handen och tummen upp med den andra. De gröna färgerna passar webbplatsens utseende.</p>
+        <p>Bilden togs fram med ChatGPTs bildverktyg utifrån mina önskemål. Jag granskade förslaget och bad om en hantel och tummen upp innan jag godkände bilden. En separat mobilversion togs därefter fram med samma motiv i ett smalare format. Jag har inte redigerat bilderna manuellt i ett bildredigeringsprogram.</p>
+        <h3>Bilder på startsidan</h3>
         <ul>
-          <li>
-            <strong>images/traning-desktop.svg:</strong> kodskapad vektorillustration med gymnast, vikter och gymmiljö. Angiven yta 1200 × 1020. Används som standardbild i picture på index.html.
-          </li>
-          <li>
-            <strong>images/traning-mobil.svg:</strong> separat vektorfil med angiven yta 700 × 760, närmare utsnitt och förskjuten person. Används av source media="(max-width: 599px)" på index.html. Det är alltså inte enbart samma fil med en annan visningsbredd.
-          </li>
-          <li>
-            <strong>images/favicon.svg:</strong> enkel kodskapad A-symbol, 64 × 64. Refereras som sidikon på verksamhetssidorna.
-          </li>
+          <li><strong>images/traning-desktop.png:</strong> 1312 × 1199 pixlar, 1 859 125 byte. Standardbild för större skärmar, med mer av gymmiljön synlig.</li>
+          <li><strong>images/traning-mobil.png:</strong> 1122 × 1402 pixlar, 2 026 228 byte. En stående variant med personen större i bild och mindre tom yta vid sidan.</li>
+          <li><strong>images/favicon.svg:</strong> webbplatsens befintliga sidikon med en A-symbol.</li>
         </ul>
-        <p>
-          Bilderna är valda för att undvika externa beroenden och skapa en sammanhållen grön-orange stil. Huvudbildens alt-text beskriver motivet; dekorativa former inne i bilden har ingen egen betydelse.
-        </p>
-        <p>Desktopillustrationens viewBox är 1200 × 1020 och mobilillustrationens 700 × 760. SVG beskriver motivet med vektorformer och har därför en koordinatyta snarare än en fast rasterupplösning. Båda filerna är för närvarande 2 747 byte och favicon-filen 199 byte. Filstorlekarna är uppmätta i den aktuella projektmappen, inte uppskattningar eller exportresultat från ett bildprogram.</p>
-        <p>Avvägningen med SVG är att enkla former kan skalas med skarp återgivning och liten filstorlek. Ett fotografi skulle kunna ge en annan känsla av miljö och verksamhet, men skulle också kräva ett dokumenterat bildval och lämpliga exportinställningar. Inga fotografier av boksidorna används som webbplatsbilder; registerfotografierna är underlag för läshänvisningar i rapporten.</p>
-        <p>För fortsatt bildarbete behöver originalet sparas separat och varje faktisk ändring dokumenteras. Beskriv vilket problem ändringen löser: exempelvis att huvudmotivet blev för litet i mobilformat. Redovisa sedan utförd åtgärd och exporterad fil. Kvalitetsinställning ska anges när formatet och programmet har en sådan inställning. Ange inte en JPEG-kvalitet för en SVG-export. Om en bild kommer från en extern källa behöver upphovsperson och användningsvillkor kontrolleras för just den bilden.</p>
-        <h3>Dokumenterat bildunderlag och redigeringsstatus</h3>
-        <dl>
-          <dt>Original, källa och upphov</dt>
-          <dd>De tre lokala SVG-filerna har skapats med kod för ActiveZone. Inget externt originalfotografi eller separat fotograforiginal ingår. Någon extern upphovsperson, hämtningsadress eller bildlicens har därför inte registrerats. Filerna åtföljs inte av något särskilt licensbesked.</dd>
-          <dt>Program, version och utförd bearbetning</dt>
-          <dd>Ingen användning av ett bildredigeringsprogram är dokumenterad. Programversion, manuella redigeringssteg och exportinställningar kan därför inte redovisas som genomförda. Skillnaden mellan bildversionerna är skapad i SVG-koden och ska inte likställas med dokumenterad manuell bildredigering.</dd>
-          <dt>Format, koordinatyta och filstorlek</dt>
-          <dd>Desktop: SVG, viewBox 1200 × 1020, 2 747 byte. Mobil: SVG, viewBox 700 × 760, 2 747 byte. Favicon: SVG, viewBox 64 × 64, 199 byte. Det finns ingen dokumenterad rasterkvalitet eller komprimeringsnivå från ett exportprogram.</dd>
-          <dt>Före och efter samt placering</dt>
-          <dd>Inget före- och efterunderlag från manuell redigering finns. De två färdiga illustrationerna används i startsidans picture-element och sidikonen refereras från verksamhetssidorna. Den smala bildversionen väljs till och med 599 px; den breda är standardbild.</dd>
-          <dt>Bedömning av bildkravet</dt>
-          <dd>Separata responsiva bildversioner finns och bildbytet har kontrollerats lokalt. Kravet på verklig bildredigering är däremot inte uppfyllt genom detta underlag. Detaljerna finns i <a href="dokumentation/bildredigering.md">bilddokumentationen</a>.</dd>
-        </dl>
+        <p>Startsidan använder picture-elementet för att välja mobilbilden vid skärmbredder upp till 599 px. På större skärmar visas desktopbilden. Bilderna sparas lokalt i projektet. Alt-texten är: ”En leende kvinna håller en hantel och gör tummen upp i en lugn gymmiljö.”</p>
+        <p>Båda bilderna är sparade i PNG-format direkt från bildverktyget. De har inte komprimerats eller exporterats om i ett separat program. Filstorlekarna är större än för de tidigare SVG-bilderna. De äldre SVG-filerna finns kvar som underlag men visas inte längre på startsidan.</p>
+        <p>Bildbytet är genomfört, men detta är inte dokumentation av egen manuell bildredigering. Arbetssteg och filuppgifter finns i <a href="dokumentation/bildredigering.md">bilddokumentationen</a>. Läshänvisningar enligt bokens sakregister: picture på s. 148–149, bildproduktion på s. 769–798 och responsiva bilder på s. 785–788 (Niederst Robbins, 2025).</p>
+        <p>Den 30 november kontrollerades bildbytet lokalt i Chrome vid 350, 599, 600, 900 och 1440 px. Rätt bild valdes och bilderna laddades utan fel. Startsidan och rapporten hade inget horisontellt sidöverflöde i dessa vyer. Resultatet finns i <a href="dokumentation/bildkontroll-2026-11-30.json">protokollet för bildkontrollen</a>.</p>
       </section>
       <section id="utvardering">
         <h2>
@@ -447,7 +373,7 @@
             I6. Startsidan ska ha bildmaterial och två separata bildversioner för mobil och desktop. Bildredigering ska dokumenteras.
           </dt>
           <dd>
-            Delvis uppfyllt: picture använder två lokala SVG-kompositioner. Manuell redigering i bildredigeringsprogram är INTE genomförd och måste kompletteras.
+            Delvis uppfyllt: picture använder två lokala PNG-bilder med olika format och komposition. Manuell redigering i bildredigeringsprogram är INTE genomförd och måste kompletteras.
           </dd>
           <dt>
             I7. Startsidan ska ha en väl synlig länk till rapport.html i sidfoten.
@@ -459,31 +385,34 @@
         <h3>Funktion</h3>
         <dl>
           <dt>F1. Besökaren ska från varje verksamhetssida kunna nå Start, Träning, Priser, Om oss och Kontakt med ett val i huvudmenyn.</dt>
-          <dd>Implementerat genom samma fem huvudlänkar på samtliga åtta verksamhetssidor. Länkmålen har kontrollerats lokalt. Detta visar att vägarna finns; hur lätt nya besökare hittar dem återstår att pröva med människor.</dd>
+          <dd>Samma fem huvudlänkar finns på alla åtta verksamhetssidor. Länkarna har kontrollerats lokalt. Hur lätt nya besökare hittar rätt har inte testats med deltagare.</dd>
           <dt>F2. Besökaren ska kunna växla direkt mellan träningsöversikten, Gym, Gruppträning och PT genom den lokala menyn på dessa fyra sidor.</dt>
-          <dd>Implementerat med fyra återkommande länkar och markering av aktuell sida. Brödsmulor kompletterar menyn genom att visa hierarkin. Besökaren behöver inte återvända till startsidan för att jämföra träningsformer.</dd>
+          <dd>Träningsöversikten, Gym, Gruppträning och PT har en gemensam undermeny. Aktuell sida markeras och brödsmulor visar var besökaren är.</dd>
           <dt>F3. Besökaren ska på prissidan kunna jämföra minst tre medlemsalternativ och läsa startavgift, bindningstid och uppsägningstid utan att lämna sidan.</dt>
-          <dd>Implementerat med Bas, Plus och Rabatterad Bas samt samlade villkor och PT-priser. Innehållet ger stöd för jämförelse. Om villkoren uppfattas korrekt är en fråga för användartestet, inte något som enbart kan avgöras av att texten finns.</dd>
+          <dd>Prissidan visar Bas, Plus och Rabatterad Bas, PT-priser och medlemsvillkor. Om besökare förstår villkoren behöver prövas med användartester.</dd>
           <dt>F4. Besökaren ska på gruppträningssidan kunna hitta ett pass med tillhörande veckodag, starttid, längd och nivå.</dt>
-          <dd>Implementerat med passbeskrivningar och schematabell. Passbeskrivningarna förklarar innehållet och schemat samlar tiderna. Testuppgiften om ett lugnare pass ska visa om besökaren kan förena informationen från dessa delar.</dd>
+          <dd>Passbeskrivningar och veckoschema finns på gruppträningssidan. De visar passens innehåll, nivå, dagar, tider och längd.</dd>
           <dt>F5. Besökaren ska på kontaktsidan kunna välja ärende, ange namn och e-post, välja träningsform och tid samt lämna datum, telefon och meddelande som frivilliga uppgifter.</dt>
-          <dd>Uppfyllt i den tekniska omkontrollen 2026-11-03. Alternativen Gym och 10.00–12.00 saknade ursprungligen öppnande option-tagg och kunde inte väljas separat. Taggarna har rättats i kontakt.html. A1–A3 visar därefter att båda alternativen finns och att deras valda värden följer med ett giltigt demoförsök. Mänsklig begriplighet återstår att utvärdera.</dd>
+          <dd>Formulärets val och fält finns. Listalternativen Gym och 10.00–12.00 rättades och fungerade vid omkontrollen den 3 november 2026. Se A1–A3 i avsnitt 6.</dd>
           <dt>F6. Besökaren ska vid formulärförsök få obligatoriska fält och e-postformat kontrollerade samt efter ett giltigt demoförsök kunna läsa att ingen verklig bokning har gjorts.</dt>
-          <dd>Den dokumenterade webbläsarkontrollen visar att tomma obligatoriska fält och felaktigt e-postformat avvisas och att ett giltigt demoförsök visar demomeddelandet. Telefonfältets typ innebär inte att alla telefonnummer kontrolleras. Valideringen bekräftar inte heller att en e-postadress existerar. Formuläret skickar ingen bokning till en mottagare.</dd>
+          <dd>Vid den dokumenterade kontrollen stoppade webbläsaren tomma obligatoriska fält och felaktigt e-postformat. Ett giltigt försök visade demomeddelandet. Ingen verklig bokning skickas och en e-postadress kontrolleras inte mot någon mottagare.</dd>
           <dt>F7. Besökaren ska kunna läsa huvudinnehåll och använda navigation och formulär vid 350, 600, 900 och 1440 pixels skärmbredd utan horisontell rullning av hela sidan.</dt>
-          <dd>Den tidigare dokumenterade kontrollen omfattar nio HTML-dokument vid de fyra bredderna utan horisontellt sidöverflöde. Resultatet gäller de kontrollerade versionerna och ersätter inte provning på verkliga telefoner eller av alla förstoringsinställningar. Den utökade rapporten kontrolleras separat efter redigeringen; resultatet finns i dokumentation/rapportkontroll-2026-11-03.txt.</dd>
+          <dd>Den tidigare kontrollen omfattade alla nio HTML-sidor vid 350, 600, 900 och 1440 px, utan att hela sidan behövde rullas i sidled. Resultatet gäller versionen vid kontrollen. Verkliga telefoner har inte testats.</dd>
           <dt>F8. Besökaren ska kunna använda länkar och formulär med tangentbord och se vilket element som har fokus; en hopplänk ska ge tillgång till huvudinnehållet.</dt>
-          <dd>Stöd är implementerat med vanliga HTML-länkar, inbyggda formulärkontroller, hopplänk och fokusmarkering i CSS. Den tidigare kontrollen visar att startsidans hopplänk är första tabbstopp. En automatiserad genomgång med Tab på alla nio HTML-sidor visar synlig fokusmarkering på de nådda kontrollerna. Datumfältets interna fokus har fått en kompletterande focus-within-regel. Schemat kan fokuseras och rullas med tangentbord. Skärmläsartest och mänskligt hjälpmedelstest är inte genomförda.</dd>
+          <dd>Hopplänk, fokusmarkeringar och tangentbordsstyrning finns. De har kontrollerats automatiskt. Skärmläsartest och tester med personer som använder hjälpmedel är inte genomförda.</dd>
           <dt>F9. Besökaren ska från startsidans sidfot kunna öppna rapporten och från kontaktsidan kunna läsa gymmets och receptionens olika öppettider.</dt>
-          <dd>Implementerat genom länken Läs projektrapporten och separata öppettider. Att skilja gymmets tillträde från bemannad reception hjälper den som planerar en introduktion. Adress, tider och verksamhet är fiktiva och anges som exempel.</dd>
+          <dd>Rapportlänken finns i startsidans sidfot. Kontakt visar separata öppettider för gym och reception. Verksamheten, adressen och tiderna är fiktiva.</dd>
         </dl>
         <h3>Tekniska krav och begränsningar</h3>
         <dl>
-          <dt>Gemensam presentation och tillåtna tekniker</dt><dd>De åtta verksamhetssidorna använder css/style.css. Layouten använder både Grid och Flexbox. Ingen JavaScript eller ramverkskod ingår. Rapporten har egen inbäddad CSS enligt rapportmallens undantag.</dd>
-          <dt>Bildval och bildarbete</dt><dd>Picture växlar mellan två separata filer på startsidan. Webbläsarkontrollen dokumenterar mobilfil vid 350 px och desktopfil vid 1440 px. Verklig redigering i bildprogram och dokumentation av denna återstår.</dd>
-          <dt>Lokala länkar</dt><dd>Den dokumenterade tidigare kontrollen omfattar 201 lokala referenser utan saknade mål eller fragment. Denna kontroll säger inget om HTML-elementens samtliga syntaktiska regler. Det nu rättade felet i formulärets listor visar varför länkkontroll och validering måste hållas isär.</dd>
-          <dt>Validering och användartest</dt><dd>Lokala HTML-, CSS- och tillgänglighetskontroller har genomförts 2026-11-03. Extern W3C-validering har inte genomförts eftersom granskningen avgränsats till lokala kontroller. Tre mänskliga tester har valts bort, vilket innebär att det VG-kravet inte är uppfyllt. De automatiserade A1–A3 är separat redovisade.</dd>
+          <dt>Gemensam presentation och tillåtna tekniker</dt><dd>Verksamhetssidorna använder samma CSS-fil, Grid och Flexbox. Projektets egen kod innehåller inte JavaScript eller ramverk. Rapporten har egen inbäddad CSS.</dd>
+          <dt>Bildval och bildarbete</dt><dd>Startsidan visar olika bildfiler på mobil och dator. Egen manuell redigering i bildprogram återstår.</dd>
+          <dt>Lokala länkar</dt><dd>Lokala länkar och deras mål har kontrollerats. Det är en separat kontroll från granskningen av HTML-kodens syntax.</dd>
+          <dt>Validering och användartest</dt><dd>Lokala kod- och tillgänglighetskontroller har gjorts. Officiell W3C-validering är inte genomförd. Tre mänskliga tester har valts bort; det VG-kravet är därför inte uppfyllt.</dd>
         </dl>
+        <h3>Egen reflektion</h3>
+        <p>Jag är mest nöjd med att webbplatsen känns stilren och enkel. Det stämmer med mitt mål att skapa en tydlig och välkomnande sida för personer som vill börja träna.</p>
+        <p>Det finns alltid saker att förbättra. När jag får mer erfarenhet kommer jag förmodligen att se sådant som känns nybörjaraktigt, men just nu är jag väldigt nöjd med resultatet.</p>
         <p>
           <strong>Samlad bedömning:</strong> struktur, navigering, relevant innehåll och responsiva bildversioner är implementerade. Formulärets två felaktiga listalternativ har rättats och kontrollerats på nytt i A1–A3. Kravet på egen bildredigering och VG-kravet på tre verkliga testpersoner är ännu inte uppfyllda. Officiell validering och korrekt självständig redovisning återstår också.
         </p>
@@ -492,76 +421,17 @@
         <h2>
           6. Användartest – tänka högt
         </h2>
-        <h3>
-          Syfte och rekrytering
-        </h3>
-        <p>
-          Syftet är att pröva om besökarna hittar träningsform, pris och provträningsformulär samt förstår att det är en demo. För användartest i allmänhet hänvisar Garretts sakregister till s. 47–48 (Garrett, 2011). Den specifika tänka-högt-metoden och kravet på tre deltagare följer kursuppgiften. Rekrytera minst tre verkliga personer, gärna med olika träningsvana och minst en person som använder mobil. Spara endast anonyma beteckningar T1–T3 och be om samtycke till anteckningar. Använd enbart påhittade uppgifter i formuläret.
-        </p>
-        <p>Testupplägget ska skilja vad deltagaren faktiskt gör från vad testledaren tror att beteendet betyder. Att någon pausar vid ett pris kan exempelvis vara en observation, men slutsatsen att priset är otydligt behöver stöd av deltagarens uttalande eller fortsatta handlande. Testledaren ska därför anteckna observation och tolkning var för sig. Tidsmätning är frivillig och får endast redovisas om den verkligen genomförts på ett jämförbart sätt.</p>
-        <p>Tre deltagare ger ett begränsat kvalitativt underlag. Resultatet kan visa konkreta hinder och ge förbättringsidéer, men ska inte presenteras som statistik över hela målgruppen. Om flera deltagare fastnar på samma ställe ökar skälet att undersöka det. Ett enstaka allvarligt hinder kan också motivera en ändring, särskilt om det blockerar kontaktvägen eller tangentbordsanvändning.</p>
-        <h3>
-          Genomförande
-        </h3>
-        <ol>
-          <li>
-            Berätta att det är webbplatsen som testas. Be deltagaren säga vad hen tänker, letar efter och förväntar sig.
-          </li>
-          <li>
-            Låt deltagaren börja på startsidan. Läs en uppgift i taget utan att tala om vilka länkar som ska användas.
-          </li>
-          <li>
-            Observera utan att styra. Vid tystnad kan du säga ”Vad tänker du nu?”. Notera även när du behövde hjälpa till.
-          </li>
-          <li>
-            Anteckna vägval, tvekan, fel, uppgiftsutfall och eventuella ordagranna citat. Skilj citat från dina tolkningar.
-          </li>
-          <li>
-            Samla en avslutande reflektion, prioritera problem och testa om efter faktiska ändringar.
-          </li>
-        </ol>
-        <h3>
-          Uppgifter och kriterier
-        </h3>
-        <ol>
-          <li>
-            <strong>Välj träning:</strong> ”Du är ny på gymmet. Ta reda på vilket stöd du får vid första besöket.” Klart när deltagaren hittar introduktionen och kan förklara den.
-          </li>
-          <li>
-            <strong>Jämför pris:</strong> ”Du vill träna både gym och gruppass. Vad kostar det och hur säger du upp medlemskapet?” Klart när Plus, 399 kr/mån och uppsägningstiden hittats.
-          </li>
-          <li>
-            <strong>Hitta pass:</strong> ”Hitta ett lugnare gruppass och berätta när det går.” Klart när Mjuk rörelse med korrekt dag och tid hittats.
-          </li>
-          <li>
-            <strong>Prova kontaktvägen:</strong> ”Du vill prova gymmet och få en introduktion. Visa hur du skulle göra med påhittade uppgifter.” Klart när rätt formulär hittats, relevanta val gjorts och deltagaren förstår att ingen bokning sker.
-          </li>
-        </ol>
-        <h3>Genomförda tekniska testomgångar A1–A3</h3>
-<p>Genomförandedatum: 3 november 2026. Testmetod: automatiserad webbläsarstyrning. Miljö: Lokalt installerad Google Chrome, headless via Playwright på Windows och lokal HTTP-server; simulerade visningsytor, inga fysiska mobiler eller mänskliga deltagare. Chrome-version: 154.0.8037.98. Varje omgång började på startsidan och följde samma förutbestämda länkar. Den lokala HTTP-servern användes för att kontrollera webbplatsbeteende utan att publicera något externt.</p>
-<p>Före rättningen nåddes introduktion, pris och gruppass i alla tre bredderna. Kontaktuppgiften var delvis underkänd eftersom Gym och 10.00–12.00 saknades som separata listval. Felet rättades genom att lägga till öppnande option-taggar med värdena gym respektive 10-12. Följande utfall gäller omkontrollen efter rättningen.</p>
-<article><h4>A1 – simulerad visningsyta 350 × 1000 px</h4>
-<dl><dt>Hitta introduktion – Godkänd teknisk kontroll</dt><dd>Väg: Start → Träning → Gym. Information om introduktion på cirka 25 minuter återfinns i gymmets huvudtext. Ingen slutsats om mänsklig begriplighet dras.</dd>
-<dt>Jämför pris och villkor – Godkänd teknisk kontroll</dt><dd>Väg: Gym → Priser. Kontrollerat att 399 och kalendermånad finns på prissidan. Programmet kontrollerar textens förekomst, inte att en person tolkar villkoren rätt.</dd>
-<dt>Hitta lugnare gruppass – Godkänd teknisk kontroll</dt><dd>Väg: Priser → Träning → Gruppträning. Schemarad: Onsdag 12.00 Mjuk rörelse 45 min; Lördag 10.00 Mjuk rörelse 45 min. Beskrivning och schema kan hämtas; mänsklig sökväg har inte observerats.</dd>
-<dt>Prova kontaktvägen – Godkänd teknisk kontroll</dt><dd>Väg: Gruppträning → Provträna → formulär → demomeddelande. Tomma obligatoriska fält avvisas: ja. Felaktig e-post avvisas: ja. Demomeddelande synligt: ja. Gym finns som separat val: ja. 10.00–12.00 finns som separat val: ja. Båda rättade värdena följde med formulärförsöket: ja. Påhittade uppgifter användes.</dd>
-</dl><p>Bildval på startsidan: traning-mobil.svg. Hela kontaktsidan hade inget horisontellt överflöde vid den kontrollerade vyn. Startsidan hade hopplänken som första tabbstopp.</p></article>
-<article><h4>A2 – simulerad visningsyta 900 × 1000 px</h4>
-<dl><dt>Hitta introduktion – Godkänd teknisk kontroll</dt><dd>Väg: Start → Träning → Gym. Information om introduktion på cirka 25 minuter återfinns i gymmets huvudtext. Ingen slutsats om mänsklig begriplighet dras.</dd>
-<dt>Jämför pris och villkor – Godkänd teknisk kontroll</dt><dd>Väg: Gym → Priser. Kontrollerat att 399 och kalendermånad finns på prissidan. Programmet kontrollerar textens förekomst, inte att en person tolkar villkoren rätt.</dd>
-<dt>Hitta lugnare gruppass – Godkänd teknisk kontroll</dt><dd>Väg: Priser → Träning → Gruppträning. Schemarad: Onsdag 12.00 Mjuk rörelse 45 min; Lördag 10.00 Mjuk rörelse 45 min. Beskrivning och schema kan hämtas; mänsklig sökväg har inte observerats.</dd>
-<dt>Prova kontaktvägen – Godkänd teknisk kontroll</dt><dd>Väg: Gruppträning → Provträna → formulär → demomeddelande. Tomma obligatoriska fält avvisas: ja. Felaktig e-post avvisas: ja. Demomeddelande synligt: ja. Gym finns som separat val: ja. 10.00–12.00 finns som separat val: ja. Båda rättade värdena följde med formulärförsöket: ja. Påhittade uppgifter användes.</dd>
-</dl><p>Bildval på startsidan: traning-desktop.svg. Hela kontaktsidan hade inget horisontellt överflöde vid den kontrollerade vyn. Startsidan hade hopplänken som första tabbstopp.</p></article>
-<article><h4>A3 – simulerad visningsyta 1440 × 1000 px</h4>
-<dl><dt>Hitta introduktion – Godkänd teknisk kontroll</dt><dd>Väg: Start → Träning → Gym. Information om introduktion på cirka 25 minuter återfinns i gymmets huvudtext. Ingen slutsats om mänsklig begriplighet dras.</dd>
-<dt>Jämför pris och villkor – Godkänd teknisk kontroll</dt><dd>Väg: Gym → Priser. Kontrollerat att 399 och kalendermånad finns på prissidan. Programmet kontrollerar textens förekomst, inte att en person tolkar villkoren rätt.</dd>
-<dt>Hitta lugnare gruppass – Godkänd teknisk kontroll</dt><dd>Väg: Priser → Träning → Gruppträning. Schemarad: Onsdag 12.00 Mjuk rörelse 45 min; Lördag 10.00 Mjuk rörelse 45 min. Beskrivning och schema kan hämtas; mänsklig sökväg har inte observerats.</dd>
-<dt>Prova kontaktvägen – Godkänd teknisk kontroll</dt><dd>Väg: Gruppträning → Provträna → formulär → demomeddelande. Tomma obligatoriska fält avvisas: ja. Felaktig e-post avvisas: ja. Demomeddelande synligt: ja. Gym finns som separat val: ja. 10.00–12.00 finns som separat val: ja. Båda rättade värdena följde med formulärförsöket: ja. Påhittade uppgifter användes.</dd>
-</dl><p>Bildval på startsidan: traning-desktop.svg. Hela kontaktsidan hade inget horisontellt överflöde vid den kontrollerade vyn. Startsidan hade hopplänken som första tabbstopp.</p></article>
-<h4>Tekniska reflektioner och avgränsning</h4><p>Omkontrollen visar att de två upptäckta listfelen är lösta i de provade vyerna. Att webbläsaren tidigare kunde visa formuläret trots felaktig uppmärkning visar att en synlig sida inte i sig bevisar korrekt kod. Därför behövs både provning av varje viktigt val och separat HTML/CSS-validering. Samtliga nio HTML-sidor öppnades också via den lokala webbservern utan observerade HTTP-fel eller trasiga bilder i den kontrollen.</p><p>En automatisk kontroll följer en redan bestämd väg och kan läsa text direkt. Den visar därför att innehåll och funktioner går att nå under dessa förutsättningar, men mäter inte hur en ny besökare hittar dit, upplever designen eller tolkar villkoren. De tre bredderna är tre tekniska testomgångar, inte tre personer. Inga fysiska telefoner användes och inga mänskliga tänka-högt-resultat kan härledas från testerna. Den faktiska publiceringsadressen har därefter kontrollerats separat den 3 november 2026. Resultatet redovisas under Publicering och kontroll av liveversionen. Serverns interna inställningar har inte granskats.</p>
-        <h3>Mänskliga tänka-högt-tester – inte genomförda</h3>
-        <p>Den 3 november 2026 beslutades att avstå från tester med andra människor av tidsskäl. T1, T2 och T3 har därför inte genomförts. Det finns inga genomförandedatum, deltagarenheter, mänskliga observationer, citat eller deltagarreflektioner att redovisa. Kravet på minst tre verkliga deltagare för VG är inte uppfyllt.</p>
-        <p>Testplanen ovan behålls som metodunderlag. Rättningarna av formulär, fokus, uppmärkning och textförstoring bygger på tekniska kontroller och ska inte beskrivas som förändringar efter mänskliga tester. Beslutet, testuppgifterna och skillnaden mellan teknisk kontroll och mänskligt användartest finns i <a href="dokumentation/anvandartest.md">testdokumentationen</a>.</p>
+        <h3>Tester med deltagare – inte genomförda</h3>
+        <p>Tester med andra personer valdes bort av tidsskäl den 3 november 2026. T1–T3 har därför inte genomförts. Det finns inga deltagarobservationer eller resultat från tänka-högt-tester att redovisa. VG-kravet på tre verkliga deltagare är inte uppfyllt.</p>
+        <p>Den ursprungliga planen var att låta deltagarna hitta introduktionen, jämföra priser, hitta ett lugnare gruppass och prova kontaktformuläret med påhittade uppgifter. Planen finns i <a href="dokumentation/anvandartest.md">testdokumentationen</a>. Garretts sakregister hänvisar till användartest på s. 47–48 (2011); kravet på tänka-högt-tester kommer från kursuppgiften.</p>
+        <h3>Tekniska kontroller A1–A3</h3>
+        <p>Den 3 november 2026 gjordes automatiserade kontroller i Google Chrome 154.0.8037.98 på Windows via Playwright och en lokal webbserver. A1 använde en simulerad skärmyta på 350 × 1000 px, A2 på 900 × 1000 px och A3 på 1440 × 1000 px. Inga fysiska telefoner eller deltagare användes.</p>
+        <p>Alla tre kontroller följde samma väg från startsidan. Introduktionen, priset 399 kr/mån med uppsägningsvillkor och tiderna för Mjuk rörelse gick att hitta. Detta visar att informationen fanns och gick att nå, men inte hur lätt en ny besökare förstår den.</p>
+        <p>I den första kontrollen saknades Gym och 10.00–12.00 som separata listval i formuläret. Efter rättning fungerade båda valen i alla tre bredderna. Tomma obligatoriska fält och felaktigt e-postformat stoppades. Ett försök med giltiga, påhittade uppgifter visade demomeddelandet.</p>
+        <p>Kontaktsidan hade inget horisontellt sidöverflöde i de provade bredderna. Startsidan hade hopplänken som första tabbstopp och valde dåtidens mobil- respektive desktopbild. Kontrollerna gjordes före bytet från SVG till PNG den 30 november.</p>
+        <p>Fullständiga resultat finns i <a href="dokumentation/tekniska-tester-fore-rattning-2026-11-03.json">protokollet före rättning</a> och <a href="dokumentation/tekniska-tester-2026-11-03.json">protokollet efter rättning</a>.</p>
+        <h3>Vad kontrollerna visar</h3>
+        <p>Formuläret kunde visas trots att två listalternativ var felaktigt skrivna. Därför räcker det inte att sidan ser rätt ut: både koden och funktionerna behöver kontrolleras. De automatiska kontrollerna visar att de provade vägarna fungerade vid kontrolltillfället. De visar inte hur målgruppen upplever sidan och ersätter inte mänskliga användartester.</p>
       </section>
       <section id="kallor">
         <h2>
@@ -595,6 +465,7 @@
         <p>Kodvalideringen avgränsades till lokala kontroller utan uppladdning till externa validatorer. Webbplatsen har därefter publicerats separat på Netlify. En nedladdad lokal Nu-validator kunde inte köras eftersom Windows programkontroll blockerade en av dess bibliotekskomponenter. Därför används de lokala kontrollverktygen ovan och inget W3C-godkännande påstås.</p>
         <p>Axe markerade kontrasten för meddelandefältet som ofullständigt bedömd vid båda bredderna, även efter att fältet rullats fram. Detta redovisas som en verktygsbegränsning. De beräknade färgerna är #162622 för inmatad text och #53635e för platshållartext mot vit bakgrund; platshållartextens beräknade kontrast är cirka 6,34:1. En manuell kontroll med hjälpmedel återstår.</p>
         <p>Fullständiga resultat finns i <a href="dokumentation/tillganglighet-2026-11-03.json">tillgänglighetsprotokollet</a> och <a href="dokumentation/lokal-kodkontroll-2026-11-03.json">kodkontrollprotokollet</a>. Kontrollen av den publicerade adressen redovisas nedan. Provning i andra webbläsare som kursen eventuellt kräver återstår.</p>
+        <p>Kontrollerna från den 3 november nedan gäller den tidigare versionen med SVG-bilder. Det nya bildmaterialet lades in lokalt den 30 november 2026.</p>
         <h3>Publicering och kontroll av liveversionen</h3>
         <p>Webbplatsen är publicerad på <a href="https://uppgift3gym.netlify.app/">https://uppgift3gym.netlify.app/</a>. Källkoden finns i <a href="https://github.com/danielandersincortez/uppgift3">projektets GitHub-repository</a>. Netlify är enligt projektförfattarens uppgifter kopplat till GitHub så att uppdateringar av main-grenen publiceras på webbplatsen. Den nya adressen ersätter den tidigare publiceringsadressen.</p>
         <p>Livekontroll genomförd den 3 november 2026 med Google Chrome 154.0.8037.98 via Playwright på Windows. Samtliga nio HTML-sidor svarade med HTTP 200 och inga trasiga bilder observerades. De 19 unika interna resursadresser som samlades in från sidorna svarade också med HTTP 200. Kontrollen avser tillgänglighet vid kontrolltillfället, inte en garanti för framtida drifttid.</p>

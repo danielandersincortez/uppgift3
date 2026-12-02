@@ -1,0 +1,124 @@
+{
+  "date": "2026-11-30",
+  "method": "Lokal automatiserad kontroll i Google Chrome via Playwright. Simulerade bredder; inga mänskliga deltagare.",
+  "html": [
+    {
+      "file": "grupptraning.html",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "gym.html",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "index.html",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "kontakt.html",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "om-oss.html",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "priser.html",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "pt.html",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "rapport.html",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "traning.html",
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "checks": [
+    {
+      "file": "index.html",
+      "width": 350,
+      "overflow": false,
+      "broken": 0,
+      "image": "file:///C:/Users/Daniel/Documents/Codex/2026-10-30/referenced-chatgpt-conversation-this-is-an/outputs/ActiveZone/images/traning-mobil.png",
+      "alt": "En leende kvinna håller en hantel och gör tummen upp i en lugn gymmiljö."
+    },
+    {
+      "file": "rapport.html",
+      "width": 350,
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "file": "index.html",
+      "width": 599,
+      "overflow": false,
+      "broken": 0,
+      "image": "file:///C:/Users/Daniel/Documents/Codex/2026-10-30/referenced-chatgpt-conversation-this-is-an/outputs/ActiveZone/images/traning-mobil.png",
+      "alt": "En leende kvinna håller en hantel och gör tummen upp i en lugn gymmiljö."
+    },
+    {
+      "file": "rapport.html",
+      "width": 599,
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "file": "index.html",
+      "width": 600,
+      "overflow": false,
+      "broken": 0,
+      "image": "file:///C:/Users/Daniel/Documents/Codex/2026-10-30/referenced-chatgpt-conversation-this-is-an/outputs/ActiveZone/images/traning-desktop.png",
+      "alt": "En leende kvinna håller en hantel och gör tummen upp i en lugn gymmiljö."
+    },
+    {
+      "file": "rapport.html",
+      "width": 600,
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "file": "index.html",
+      "width": 900,
+      "overflow": false,
+      "broken": 0,
+      "image": "file:///C:/Users/Daniel/Documents/Codex/2026-10-30/referenced-chatgpt-conversation-this-is-an/outputs/ActiveZone/images/traning-desktop.png",
+      "alt": "En leende kvinna håller en hantel och gör tummen upp i en lugn gymmiljö."
+    },
+    {
+      "file": "rapport.html",
+      "width": 900,
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "file": "index.html",
+      "width": 1440,
+      "overflow": false,
+      "broken": 0,
+      "image": "file:///C:/Users/Daniel/Documents/Codex/2026-10-30/referenced-chatgpt-conversation-this-is-an/outputs/ActiveZone/images/traning-desktop.png",
+      "alt": "En leende kvinna håller en hantel och gör tummen upp i en lugn gymmiljö."
+    },
+    {
+      "file": "rapport.html",
+      "width": 1440,
+      "overflow": false,
+      "broken": 0
+    }
+  ],
+  "failed": false
+}

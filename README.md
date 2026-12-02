@@ -5,12 +5,12 @@
 ## Innehåll
 - Åtta svenska verksamhetssidor och `rapport.html`.
 - En gemensam `css/style.css` för verksamhetssidorna. Rapporten har egen inbäddad CSS enligt kursens undantag.
-- Två separata lokala SVG-illustrationer för desktop och mobil samt en favicon.
+- Två separata lokala PNG-bilder för desktop och mobil samt en favicon i SVG-format. Tidigare SVG-illustrationer finns kvar som underlag.
 - `dokumentation/` innehåller testprotokoll, bildarbetslogg och verifieringsresultat.
 
 ## Kvar före eventuell redovisning
 1. Namn, kursuppgifter och uppdateringsdatum är ifyllda. Kontrollera att rapportens arbetsbeskrivning stämmer med ditt eget arbete och läs de angivna bokavsnitten.
-2. Öppna bildmaterial i ett verkligt bildredigeringsprogram. Gör egna anpassningar och dokumentera före/efter, verktyg, inställningar, storlekar och rättigheter. De medföljande SVG-filerna är kodskapade illustrationer, inte belägg för genomförd manuell bildredigering.
+2. Öppna bildmaterial i ett verkligt bildredigeringsprogram. Gör egna anpassningar och dokumentera före/efter, verktyg, inställningar, storlekar och rättigheter. De aktuella PNG-bilderna är framtagna med ChatGPTs bildverktyg. Någon egen manuell bildredigering är inte dokumenterad.
 3. Tre tänka-högt-test med verkliga personer har valts bort 2026-11-03. Det kravet är därför inte uppfyllt. De tekniska A1–A3 är inte mänskliga användartest.
 4. Kontrollera HTML och CSS i kursens validatorer. De lokala testerna ersätter inte W3C-validering.
 5. Rapporten har jämförts med kursens officiella mall (hämtad 2026-10-30). Slutför egna bokreferenser enligt Harvard och behåll endast uppgifter som stämmer med ditt faktiska arbete.
@@ -42,3 +42,5 @@ Sidreferenser för Learning Web Design har lagts till i rapporten 2026-11-02 uti
 2026-11-03: Rapportversion 0.3 utgår från den sparade rapporten i det öppna VS Code-projektet. Lokala borttagningar är bevarade. Samtliga sju ifyllnadsstycken och bildarbetsrutan har ersatts med saklig redovisning; oanvänd rutformatering har tagits bort. Bild- och testdokumentationen innehåller faktisk status i stället för tomma fält. Vid uppdateringen till version 0.3 påstods inte läsning av bokavsnittens fulltext, manuell bildredigering, mänskliga tester eller publicering vara genomförda.
 
 2026-11-03: Rapportversion 0.4 dokumenterar den nya publiceringsadressen och livekontroll av nio sidor vid 350 och 1440 px. Netlifys tillagda skript skiljs från projektets egen HTML/CSS. Ingen uppladdning till externa validatorer har gjorts.
+
+2026-11-30: Godkänt nytt bildmotiv infört lokalt: leende kvinna med hantel och tummen upp. Separat stående mobilversion, uppdaterad alt-text och omskrivet bildavsnitt i rapporten utifrån författarens egna motivval. Äldre testprotokoll gäller tidigare bilder.

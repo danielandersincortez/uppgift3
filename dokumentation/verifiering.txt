@@ -41,3 +41,10 @@ Ingen formulärinmatning eller inskickning i denna livekontroll.
 Netlifys tillägg skiljs från projektets egen kod. Hostinginställningar har inte ändrats.
 Detaljer: publiceringskontroll-2026-11-03.json.
 Lokal omkontroll av version 0.4: nio HTML-dokument utan fel eller varningar; 380 CSS-deklarationer accepterade; 204 lokala referenser utan saknade mål eller ankare. Tidigare layout- och tillgänglighetsresultat ovan avser de tidigare körningarna.
+
+BILDBYTE 2026-11-30
+Nya lokala PNG-bilder för mobil och desktop samt uppdaterad alt-text och bildbeskrivning.
+Lokal HTML-kontroll: nio dokument, inga fel eller varningar.
+Startsida och rapport kontrollerade i Chrome vid 350, 599, 600, 900 och 1440 px: rätt bild, inga trasiga bilder eller horisontellt sidöverflöde.
+205 lokala referenser utan saknade mål eller ankare.
+Detaljer: bildkontroll-2026-11-30.json. Historiska kontroller ovan gäller respektive tidigare version.
