@@ -37,7 +37,7 @@
     <main>
       <header>
         <p class="kicker">
-          Webbteknik · U3 · Rapportutkast
+          Webbteknik · U3
         </p>
         <h1>
           ActiveZone – Träningscenter
@@ -52,7 +52,7 @@
           <strong>Författare:</strong> Daniel Andersin Cortez.<br>
           <strong>Lärosäte och utbildning:</strong> Linnéuniversitetet (LNU), Webbprogrammerare.<br>
           <strong>Kurs:</strong> 1ME321 Webbteknik.<br>
-          <strong>Rapportutkast uppdaterat:</strong> 30 november 2026.<br>
+          <strong>Rapport uppdaterad:</strong> 3 december 2026.<br>
           <strong>Version:</strong> 0.6. Uppgift: U3.
         </p>
       </header>
@@ -74,7 +74,7 @@
             <a href="#bilder">Bilder</a>
           </li>
           <li>
-            <a href="#utvardering">Egen reflektion</a>
+            <a href="#utvardering">Utvärdering mot kravspecifikationen</a>
           </li>
           <li>
             <a href="#test">Användartest – tänka högt</a>
@@ -90,9 +90,15 @@
         <p>Jag valde att skapa en webbplats för det fiktiva träningscentret ActiveZone eftersom jag själv letar efter ett gym för att börja träna. Besökarna ska kunna hitta aktiviteter och gruppträning där de också kan lära känna andra.</p>
         <h3>Målgrupp</h3>
         <p>Webbplatsen riktar sig till motionärer och nybörjare som vill komma igång med träning. Jag befinner mig själv i den situationen och kan därför relatera till målgruppen.</p>
-        <h3>Information som är viktig för målgruppen</h3>
-        <p>När jag letar efter ett gym är läget, öppettiderna, träningsformerna och utrustningen viktigast för mig. Med tillgänglighet menar jag var gymmet ligger, hur långt det är dit och vad som finns i närheten. Jag vill också veta om gymmet har generösa öppettider, kanske dygnet runt, så att det går att hitta en tid som passar. Därför vill jag att besökarna enkelt ska kunna hitta den informationen på webbplatsen.</p>
-        <p>Beskrivningen utgår från mina egna erfarenheter och tankar. Jag har inte undersökt målgruppens behov genom intervjuer eller enkäter.</p>
+        <h3>Användarnas behov</h3>
+        <ul>
+          <li>Hitta gymmets läge och öppettider för att avgöra om det passar i vardagen.</li>
+          <li>Jämföra träningsformer och se vilken utrustning som finns.</li>
+          <li>Hitta priser och medlemsvillkor för att välja ett alternativ som passar budgeten.</li>
+          <li>Få tydlig information om hur man kommer igång och provar på träningen.</li>
+          <li>Hitta gruppträning där man kan träna tillsammans och lära känna andra.</li>
+          <li>Hitta en kontaktväg för frågor och önskemål om provträning eller personlig träning.</li>
+        </ul>
       </section>
       <section id="krav">
         <h2>
@@ -168,8 +174,7 @@
         <p>Layouten använder flexbox för bland annat menyer och grid för innehållskolumner. Flexbox behandlas på s. 427–458 och Grid Layout på s. 459–504. Responsiv webbdesign behandlas på s. 505–550, med mediefrågor på s. 513–522 och val av brytpunkter på s. 529–530 (Niederst Robbins, 2025). Projektets brytpunkter på 600 och 900 px är egna tillämpningar.</p>
         <p>Kontaktformuläret använder flera inmatningstyper med etiketter och grupperade fält. Formulär behandlas på s. 167–204, textinmatning på s. 175–179, radioknappar på s. 182–183, kryssrutor på s. 184 och listval på s. 185–187. Datum- och tidsval behandlas på s. 188–189. Etiketter och gruppering med fieldset och legend kopplas till s. 192–195 (Niederst Robbins, 2025).</p>
         <p>Bildval med picture behandlas på s. 148–149 och produktion av responsiva bilder på s. 785–788. Alt-text kopplas till s. 138–139. För synligt tangentbordsfokus hänvisar registret till :focus-visible på s. 334 och 337, för färgkontrast till s. 311 och för responsiv typografi till s. 537–540 (Niederst Robbins, 2025).</p>
-        <p>Linnéuniversitetets föreläsningar, laborationer och uppgiftsanvisningar styr uppgiftens avgränsning, validering och redovisning. Att kursbokens titel innehåller JavaScript innebär inte att det ska användas i detta HTML- och CSS-projekt. Förlagens bokuppgifter och Garretts kapitelindelning har kontrollerats. Sidangivelser för Learning Web Design har därefter hämtats ur de tillhandahållna registerbilderna. För att kontrollera hur en viss förklaring stöder resonemanget behöver även de angivna boksidorna läsas. Även Garrett-hänvisningarnas sidnummer har nu kompletterats från fotografier av bokens sakregister, s. 165–172, tillhandahållna 2026-11-02. Registeruppslagen visar var ämnena behandlas; de är inte belägg för att respektive avsnitts brödtext har granskats.
-        </p>
+        <p>Kursens uppgiftsanvisningar styr projektets omfattning och redovisning. Kopplingarna till global och lokal navigering samt informationsdesign har kontrollerats mot fotografier av Garretts boktext på s. 120–125. Övriga sidnummer bygger på sakregistren och behöver kontrolleras mot de aktuella boksidorna.</p>
         <h3>
           Plan 1 – Strategi
         </h3>
@@ -222,9 +227,8 @@
             </ul>
           </li>
         </ul>
-        <p>Huvudmenyn länkar till Start, Träning, Priser, Om oss och Kontakt. Inom Träning finns en extra meny för Gym, Gruppträning och PT. Brödsmulorna visar var i webbplatsen besökaren befinner sig. Rapportlänken ligger i sidfoten.</p>
+        <p>Garrett (2011, s. 120–121) skiljer mellan global navigering, som ger tillgång till webbplatsens huvuddelar, och lokal navigering, som länkar mellan närliggande sidor. På min webbplats fungerar huvudmenyn som global navigering. Undermenyn mellan Träning, Gym, Gruppträning och PT är lokal navigering. Jag valde den för att besökaren enkelt ska kunna jämföra träningsformerna utan att gå tillbaka till startsidan.</p>
         <p>Besökaren kan till exempel gå från Start till Träning, vidare till Gym och sedan till Priser eller Kontakt. Det är en tänkt väg genom sidan, inte ett resultat från användartester. Indelningen har inte prövats med kortsortering eller andra målgruppsundersökningar.</p>
-        <p>Läshänvisning enligt sakregistret: Garrett (2011), huvudmeny/global navigation s. 120–121 och lokal navigation s. 121.</p>
         <h3>
           Plan 4 – Skelett
         </h3>
@@ -288,7 +292,7 @@
         </div>
         <p>Grid och Flexbox placerar innehåll bredvid varandra när det finns plats. Vid mindre skärmbredder läggs innehållet under varandra. Layouten ändras vid 600 och 900 px. Menyn är alltid synlig och kan delas upp på flera rader.</p>
         <p>Skisserna ovan visar hur den färdiga webbplatsen är uppbyggd. De har gjorts i efterhand och är inte skisser från tiden före kodningen.</p>
-        <p>Formuläret är uppdelat i ärende, kontaktuppgifter och meddelande. Varje fält har en synlig etikett. Obligatoriska uppgifter markeras och förklaras. Alternativet ”Jag är osäker” finns för den som inte valt träningsform.</p>
+        <p>Garrett (2011, s. 124–125) beskriver hur information kan bli tydligare genom att ordnas och grupperas. På kontaktsidan är formuläret uppdelat i ärende, kontaktuppgifter och meddelande. Uppdelningen ska göra det lättare för besökaren att förstå vilka uppgifter som hör ihop.</p>
         <p>Hopplänk och synliga fokusmarkeringar hjälper den som använder tangentbord. Schemat kan också nås och rullas med tangentbord. Dessa funktioner har kontrollerats tekniskt, men inte testats med deltagare.</p>
         <h3>
           Plan 5 – Yta
@@ -316,7 +320,7 @@
         <h2>4. Bilder</h2>
         <p>När jag granskade den tidigare bilden såg jag att shortsen och fötterna inte såg naturliga ut. Jag ville därför byta till ett enklare motiv som passar målgruppen bättre.</p>
         <p>Jag ville visa en person med vanlig kroppsbyggnad som ser ut att må bra av att träna. Bilden skulle kännas välkomnande och inte fokusera på stora muskler eller en viss kroppsstorlek. Jag valde en bild av en leende kvinna med en hantel i ena handen och tummen upp med den andra. De gröna färgerna passar webbplatsens utseende.</p>
-        <p>Bilden togs fram med ChatGPTs bildverktyg utifrån mina önskemål. Jag granskade förslaget och bad om en hantel och tummen upp innan jag godkände bilden. En separat mobilversion togs därefter fram med samma motiv i ett smalare format. Jag har inte redigerat bilderna manuellt i ett bildredigeringsprogram.</p>
+        <p>Bilden togs fram med ChatGPTs bildverktyg utifrån mina önskemål. Jag granskade förslaget och bad om en hantel och tummen upp innan jag godkände bilden. En separat mobilversion togs därefter fram med samma motiv i ett smalare format. Jag har inte redigerat bilderna manuellt eftersom jag saknar ett bildredigeringsprogram att arbeta i.</p>
         <h3>Bilder på startsidan</h3>
         <ul>
           <li><strong>images/traning-desktop.png:</strong> 1312 × 1199 pixlar, 1 859 125 byte. Standardbild för större skärmar, med mer av gymmiljön synlig.</li>
@@ -327,7 +331,46 @@
         <p>Båda bilderna är sparade i PNG-format direkt från bildverktyget. De har inte komprimerats eller exporterats om i ett separat program. Filstorlekarna är större än för de tidigare SVG-bilderna. De äldre SVG-filerna finns kvar som underlag men visas inte längre på startsidan.</p>
       </section>
       <section id="utvardering">
-        <h2>5. Egen reflektion</h2>
+        <h2>5. Utvärdering mot kravspecifikationen</h2>
+        <h3>Innehåll</h3>
+        <dl>
+          <dt>I1. Webbplatsen ska ha åtta svenska verksamhetssidor med filnamnen index, traning, gym, grupptraning, pt, priser, om-oss och kontakt.</dt>
+          <dd>Uppfyllt. Alla åtta sidor finns med svenskt innehåll.</dd>
+          <dt>I2. Gym, gruppträning och PT ska var och en ha en egen sida med målgrupp, innehåll och information inför första besöket.</dt>
+          <dd>Uppfyllt. Gym, gruppträning och PT har egna sidor som beskriver träningen, vem den passar och första besöket.</dd>
+          <dt>I3. Gruppträningssidan ska innehålla minst tre passbeskrivningar och ett veckoschema med minst fem tillfällen.</dt>
+          <dd>Uppfyllt. Gruppträningssidan visar tre pass och fem schematillfällen.</dd>
+          <dt>I4. Prissidan ska visa minst tre medlemsalternativ, PT-priser, startavgift, bindnings- och uppsägningstid.</dt>
+          <dd>Uppfyllt. Prissidan visar tre medlemsalternativ, PT-priser, startavgift, bindningstid och uppsägningstid.</dd>
+          <dt>I5. Kontakt- och sidfotsinnehåll ska ange fiktiv adress samt separata öppettider för gym och reception.</dt>
+          <dd>Uppfyllt. Kontaktsidan och sidfoten visar fiktiv adress samt separata tider för gym och reception.</dd>
+          <dt>I6. Startsidan ska ha bildmaterial och två separata bildversioner för mobil och desktop. Bildredigering ska dokumenteras.</dt>
+          <dd>Delvis uppfyllt. Separata bilder för mobil och dator finns. Jag har inte redigerat dem i ett bildprogram eftersom jag saknar ett sådant program.</dd>
+          <dt>I7. Startsidan ska ha en väl synlig länk till rapport.html i sidfoten.</dt>
+          <dd>Uppfyllt. Länken ”Läs projektrapporten” är tydligt markerad i startsidans sidfot.</dd>
+        </dl>
+        <h3>Funktion</h3>
+        <dl>
+          <dt>F1. Besökaren ska från varje verksamhetssida kunna nå Start, Träning, Priser, Om oss och Kontakt med ett val i huvudmenyn.</dt>
+          <dd>Uppfyllt. Samma fem huvudlänkar finns på alla verksamhetssidor och länkmålen har kontrollerats lokalt.</dd>
+          <dt>F2. Besökaren ska kunna växla direkt mellan träningsöversikten, Gym, Gruppträning och PT genom den lokala menyn på dessa fyra sidor.</dt>
+          <dd>Uppfyllt. Undermenyn länkar mellan träningsöversikten, Gym, Gruppträning och PT.</dd>
+          <dt>F3. Besökaren ska på prissidan kunna jämföra minst tre medlemsalternativ och läsa startavgift, bindningstid och uppsägningstid utan att lämna sidan.</dt>
+          <dd>Uppfyllt. De tre medlemsalternativen och villkoren finns samlade på prissidan.</dd>
+          <dt>F4. Besökaren ska på gruppträningssidan kunna hitta ett pass med tillhörande veckodag, starttid, längd och nivå.</dt>
+          <dd>Uppfyllt. Passbeskrivningarna och schemat visar nivå, dag, starttid och längd.</dd>
+          <dt>F5. Besökaren ska på kontaktsidan kunna välja ärende, ange namn och e-post, välja träningsform och tid samt lämna datum, telefon och meddelande som frivilliga uppgifter.</dt>
+          <dd>Uppfyllt vid den dokumenterade kontrollen. Formulärets fält och val fungerade efter rättning av två listalternativ.</dd>
+          <dt>F6. Besökaren ska vid formulärförsök få obligatoriska fält och e-postformat kontrollerade samt efter ett giltigt demoförsök kunna läsa att ingen verklig bokning har gjorts.</dt>
+          <dd>Uppfyllt vid den dokumenterade kontrollen. Obligatoriska fält och e-postformat kontrollerades, och ett giltigt försök visade demomeddelandet.</dd>
+          <dt>F7. Besökaren ska kunna läsa huvudinnehåll och använda navigation och formulär vid 350, 600, 900 och 1440 pixels skärmbredd utan horisontell rullning av hela sidan.</dt>
+          <dd>Uppfyllt i tidigare lokala kontroller vid de fyra bredderna. Verkliga telefoner har inte testats.</dd>
+          <dt>F8. Besökaren ska kunna använda länkar och formulär med tangentbord och se vilket element som har fokus; en hopplänk ska ge tillgång till huvudinnehållet.</dt>
+          <dd>Uppfyllt i den automatiserade tangentbordskontrollen. Hopplänk och synliga fokusmarkeringar finns. Skärmläsartest är inte genomfört.</dd>
+          <dt>F9. Besökaren ska från startsidans sidfot kunna öppna rapporten och från kontaktsidan kunna läsa gymmets och receptionens olika öppettider.</dt>
+          <dd>Uppfyllt. Rapporten nås från startsidans sidfot och kontaktsidan visar separata öppettider för gym och reception.</dd>
+        </dl>
+        <h3>Egen reflektion</h3>
         <p>Jag är mest nöjd med att webbplatsen känns stilren och enkel. Det stämmer med mitt mål att skapa en tydlig och välkomnande sida för personer som vill börja träna.</p>
         <p>Det finns alltid saker att förbättra. När jag får mer erfarenhet kommer jag förmodligen att se sådant som känns nybörjaraktigt, men just nu är jag väldigt nöjd med resultatet.</p>
       </section>
@@ -346,7 +389,7 @@
           <li>Niederst Robbins, J. (2025). <cite>Learning Web Design: A Beginner’s Guide to HTML, CSS, JavaScript, and Web Graphics</cite>. 6 uppl. O’Reilly Media. <a href="https://www.oreilly.com/library/view/learning-web-design/9781098137670/">Förlagets bokuppgifter</a>.</li>
           <li>Linnéuniversitetet (u.å.). <a href="https://medieteknik.lnu.se/wt1/uppgifter/3/">Uppgiftsanvisning för U3</a>, <a href="https://medieteknik.lnu.se/wt1/om/examination/#requirements">examinationskrav</a> och <a href="https://medieteknik.lnu.se/wt1/downloads/rapport.zip">rapportmall</a>.</li>
         </ul>
-        <p>Böckernas sidnummer är hämtade från fotografier av sakregistren. De angivna boksidorna och upplagorna behöver fortfarande kontrolleras mot böckerna.</p>
+        <p>Garretts beskrivningar av navigering och informationsdesign har kontrollerats mot den fotograferade boktexten på s. 120–125. Övriga sidhänvisningar bygger på sakregistren och behöver kontrolleras mot boktexten. Böckernas upplagor behöver också bekräftas.</p>
         <h3>Kod och tillgänglighet</h3>
         <p>Vid den lokala granskningen den 3 november 2026 hittades inga kvarvarande HTML-fel eller CSS-syntaxfel med de använda verktygen. Tangentbordsfokus, textbrytning och formulärets läsbarhet förbättrades. Förstorad text kontrollerades också.</p>
         <p>Den automatiska tillgänglighetskontrollen gav inga konstaterade överträdelser i de provade vyerna, men kunde inte bedöma meddelandefältets kontrast fullständigt. Det är ingen garanti för full tillgänglighet. Officiell W3C-validering, skärmläsartest och egen manuell bildredigering återstår.</p>
