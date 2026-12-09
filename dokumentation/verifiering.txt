@@ -48,3 +48,13 @@ Lokal HTML-kontroll: nio dokument, inga fel eller varningar.
 Startsida och rapport kontrollerade i Chrome vid 350, 599, 600, 900 och 1440 px: rätt bild, inga trasiga bilder eller horisontellt sidöverflöde.
 205 lokala referenser utan saknade mål eller ankare.
 Detaljer: bildkontroll-2026-11-30.json. Historiska kontroller ovan gäller respektive tidigare version.
+
+LOKAL GRANSKNING 2026-12-09
+9 HTML-dokument: inga rapporterade fel eller varningar i html-validate.
+380 CSS-deklarationer kontrollerade med css-tree och Chrome; inga rapporterade fel.
+203 lokala referenser: inga saknade filer eller fragment.
+38 sid-/breddkombinationer i Chrome 159.0.8154.58: inga trasiga bilder eller sidöverflöden.
+Formulärets obligatoriska fält, e-postformat och demomeddelande fungerar. Global och lokal navigation kontrollerad.
+Nya JPEG-filer exporterade i Paint av assistenten. Egen manuell bildredigering kvarstår.
+Kursens föreskrivna validering ej genomförd: lokal Nu/Java blockerad av Windows programkontroll. Inga externa validatoruppladdningar.
+Ingen ny publicering eller livekontroll. Detaljer: granskning-2026-12-09.json.

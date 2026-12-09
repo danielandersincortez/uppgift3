@@ -5,15 +5,15 @@
 ## Innehåll
 - Åtta svenska verksamhetssidor och `rapport.html`.
 - En gemensam `css/style.css` för verksamhetssidorna. Rapporten har egen inbäddad CSS enligt kursens undantag.
-- Två separata lokala PNG-bilder för desktop och mobil samt en favicon i SVG-format. Tidigare SVG-illustrationer finns kvar som underlag.
+- Två separata lokala JPEG-bilder för desktop och mobil samt en favicon i SVG-format. PNG-original och tidigare SVG-illustrationer finns kvar som underlag.
 - `dokumentation/` innehåller testprotokoll, bildarbetslogg och verifieringsresultat.
 
 ## Kvar före eventuell redovisning
 1. Namn, kursuppgifter och uppdateringsdatum är ifyllda. Kontrollera att rapportens arbetsbeskrivning stämmer med ditt eget arbete och läs de angivna bokavsnitten.
-2. Öppna bildmaterial i ett verkligt bildredigeringsprogram. Gör egna anpassningar och dokumentera före/efter, verktyg, inställningar, storlekar och rättigheter. De aktuella PNG-bilderna är framtagna med ChatGPTs bildverktyg. Någon egen manuell bildredigering är inte dokumenterad.
+2. Öppna bildmaterial i ett verkligt bildredigeringsprogram. Gör egna anpassningar och dokumentera före/efter, verktyg, inställningar, storlekar och rättigheter. Motiven är framtagna med ChatGPTs bildverktyg. Assistenten skapade mindre JPEG-versioner i Microsoft Paint 2026-12-09; detta är dokumenterat men räknas inte som Daniels egen manuella redigering.
 3. Tre tänka-högt-test med verkliga personer har valts bort 2026-11-03. Det kravet är därför inte uppfyllt. De tekniska A1–A3 är inte mänskliga användartest.
 4. Kontrollera HTML och CSS i kursens validatorer. De lokala testerna ersätter inte W3C-validering.
-5. Rapporten har jämförts med kursens officiella mall (hämtad 2026-10-30). Slutför egna bokreferenser enligt Harvard och behåll endast uppgifter som stämmer med ditt faktiska arbete.
+5. Läs själv de hänvisade boksidorna och rapporten. Lärarens invändning om självständigt arbete måste hanteras; tekniska rättningar visar inte att rapport eller kod har tagits fram självständigt. Kursen tillåter inte AI-genererad kod.
 6. Webbplatsen är publicerad på https://uppgift3gym.netlify.app/ och källkoden finns på https://github.com/danielandersincortez/uppgift3. Teknisk livekontroll genomförd 2026-11-03; se rapporten och dokumentation/publiceringskontroll-2026-11-03.json. Provning i andra webbläsare återstår.
 
 ## Formulär
@@ -27,13 +27,10 @@ Kurskrav: https://medieteknik.lnu.se/wt1/om/examination/#requirements
 Rapportmall: https://medieteknik.lnu.se/wt1/downloads/rapport.zip
 
 ## Kurslitteratur som grund
-Garrett, The Elements of User Experience, andra upplagan: designmodellens fem plan.
-Niederst Robbins, Learning Web Design, senaste upplagan enligt kurslistan: teknisk referensram för HTML, CSS, formulär, responsiv layout och webbilder. Förlagets sjätte upplaga (2025) är angiven i rapporten; kontrollera mot den upplaga du använder.
-Linnéuniversitetets webbaserade material: kursens specifika instruktioner och arbetssätt.
-Bibliografiska uppgifter och Garretts kapitelindelning har kontrollerats mot förlagen. Böckernas fulltext har inte granskats; kontrollera och komplettera sidreferenser efter egen läsning.
-HTML-, CSS- och SVG-filerna har rensats från kodkommentarer 2026-11-01. Synligt sidinnehåll är kvar. Rapportens tidigare kompletteringsrutor har den 3 november ersatts med löpande text och faktisk status.
+Garrett, J. J. (2011), The Elements of User Experience, andra upplagan, New Riders. Rapportens resonemang om strategi, omfattning, struktur, navigation, informationsdesign och visuellt intryck har kontrollerats mot de uppladdade fotografierna av bokens text. Endast referenser som används i den aktuella rapporten finns i dess källförteckning.
+Linnéuniversitetets uppgiftsanvisningar och examinationskrav styr redovisningen.
 
-Sidreferenser för Learning Web Design har lagts till i rapporten 2026-11-02 utifrån tillhandahållna fotografier av sakregistret (s. 873–892). Dessa är läshänvisningar; sakregistret ersätter inte läsning av respektive avsnitt. Garretts sidnummer har också kompletterats 2026-11-02 från de tillhandahållna fotografierna av sakregistret, s. 165–172. Läs de angivna avsnitten för att kontrollera hur de stöder resonemangen.
+HTML-, CSS- och SVG-filerna har rensats från kodkommentarer 2026-11-01. Synligt sidinnehåll är kvar. Rapportens tidigare kompletteringsrutor har den 3 november ersatts med löpande text och faktisk status.
 
 2026-11-03: Två listalternativ i kontaktformuläret rättade. Tre tekniska testomgångar A1–A3 via lokal HTTP-server genomförda och redovisade i rapporten. Mänskliga T1–T3 har valts bort och är inte genomförda. Rapporten innehåller Daniel Andersin Cortez och 1ME321 Webbteknik.
 
@@ -44,3 +41,7 @@ Sidreferenser för Learning Web Design har lagts till i rapporten 2026-11-02 uti
 2026-11-03: Rapportversion 0.4 dokumenterar den nya publiceringsadressen och livekontroll av nio sidor vid 350 och 1440 px. Netlifys tillagda skript skiljs från projektets egen HTML/CSS. Ingen uppladdning till externa validatorer har gjorts.
 
 2026-11-30: Godkänt nytt bildmotiv infört lokalt: leende kvinna med hantel och tummen upp. Separat stående mobilversion, uppdaterad alt-text och omskrivet bildavsnitt i rapporten utifrån författarens egna motivval. Äldre testprotokoll gäller tidigare bilder.
+
+2026-12-09: Webbversioner exporterade i Microsoft Paint med assistenthjälp. PNG-original bevarade. Rapportens resonemang om visuellt intryck kopplat till fotograferad boktext s. 38–39. Ingen extern validering har utförts.
+
+2026-12-09: Ny lokal granskning av rapport, länkar, HTML, CSS, responsivt bildbyte och formulär. Se dokumentation/granskning-2026-12-09.json. Kursens föreskrivna validering kvarstår: den lokala Nu-validatorns Java-program blockerades av Windows programkontroll. Ändringarna är inte publicerade i denna omgång.
