@@ -1,0 +1,637 @@
+{
+  "date": "2026-12-10",
+  "checkedAt": "2026-12-10T10:38:19.677Z",
+  "base": "https://uppgift3gym.netlify.app/",
+  "browser": "159.0.8154.58",
+  "scope": "Publicerad version kontrollerad 10 december 2026 före push av samma dags textjusteringar. Inga mänskliga deltagare eller fysiska telefoner.",
+  "checks": [
+    {
+      "file": "grupptraning.html",
+      "width": 350,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "gym.html",
+      "width": 350,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "index.html",
+      "width": 350,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "picture": "https://uppgift3gym.netlify.app/images/traning-mobil.jpg",
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "kontakt.html",
+      "width": 350,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "om-oss.html",
+      "width": 350,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "priser.html",
+      "width": 350,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "pt.html",
+      "width": 350,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "rapport.html",
+      "width": 350,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": false,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "traning.html",
+      "width": 350,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "grupptraning.html",
+      "width": 599,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "gym.html",
+      "width": 599,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "index.html",
+      "width": 599,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "picture": "https://uppgift3gym.netlify.app/images/traning-mobil.jpg",
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "kontakt.html",
+      "width": 599,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "om-oss.html",
+      "width": 599,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "priser.html",
+      "width": 599,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "pt.html",
+      "width": 599,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "rapport.html",
+      "width": 599,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": false,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "traning.html",
+      "width": 599,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "grupptraning.html",
+      "width": 600,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "gym.html",
+      "width": 600,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "index.html",
+      "width": 600,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "picture": "https://uppgift3gym.netlify.app/images/traning-desktop.jpg",
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "kontakt.html",
+      "width": 600,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "om-oss.html",
+      "width": 600,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "priser.html",
+      "width": 600,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "pt.html",
+      "width": 600,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "rapport.html",
+      "width": 600,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": false,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "traning.html",
+      "width": 600,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "grupptraning.html",
+      "width": 900,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "gym.html",
+      "width": 900,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "index.html",
+      "width": 900,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "picture": "https://uppgift3gym.netlify.app/images/traning-desktop.jpg",
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "kontakt.html",
+      "width": 900,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "om-oss.html",
+      "width": 900,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "priser.html",
+      "width": 900,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "pt.html",
+      "width": 900,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "rapport.html",
+      "width": 900,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": false,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "traning.html",
+      "width": 900,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "grupptraning.html",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "gym.html",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "index.html",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "picture": "https://uppgift3gym.netlify.app/images/traning-desktop.jpg",
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "kontakt.html",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "om-oss.html",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "priser.html",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "pt.html",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "rapport.html",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": false,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    },
+    {
+      "file": "traning.html",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "broken": [],
+      "h1": 1,
+      "reportLink": true,
+      "scripts": [
+        "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "url": "https://uppgift3gym.netlify.app/images/favicon.svg",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/css/style.css",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/traning",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/priser",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/om-oss",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/kontakt",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/gym",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/grupptraning",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/pt",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/rapport",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/.netlify/scripts/hud?variant=public",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/images/traning-mobil.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/images/traning-desktop.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/dokumentation/bildredigering.md",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/dokumentation/granskning-2026-12-09.json",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/dokumentation/tillganglighet-2026-11-03.json",
+      "status": 200
+    },
+    {
+      "url": "https://uppgift3gym.netlify.app/dokumentation/publiceringskontroll-2026-11-03.json",
+      "status": 200
+    }
+  ],
+  "failures": [],
+  "form": {
+    "emptyInvalid": true,
+    "badEmailRejected": true,
+    "resultVisible": true,
+    "url": "https://uppgift3gym.netlify.app/kontakt.html?arende=provtraning&namn=Testperson&epost=test%40example.invalid&telefon=&datum=&traningsform=gym&tid=10-12&meddelande=&demo=ja#form-demo",
+    "note": "Endast påhittade uppgifter. GET-demo, ingen verklig bokning eller meddelandetjänst."
+  },
+  "skipLinkFirst": true
+}

@@ -58,3 +58,9 @@ Formulärets obligatoriska fält, e-postformat och demomeddelande fungerar. Glob
 Nya JPEG-filer exporterade i Paint av assistenten. Egen manuell bildredigering kvarstår.
 Kursens föreskrivna validering ej genomförd: lokal Nu/Java blockerad av Windows programkontroll. Inga externa validatoruppladdningar.
 Ingen ny publicering eller livekontroll. Detaljer: granskning-2026-12-09.json.
+
+TEXT- OCH PUBLICERINGSKONTROLL 2026-12-10
+9 HTML-filer och 380 CSS-deklarationer utan rapporterade fel i lokala verktyg.
+204 lokala referenser utan saknade mål eller fragment.
+Live: 45 sid-/breddkombinationer och 18 interna resursadresser utan konstaterade fel. Formulärkontroller och demomeddelande provade med påhittade uppgifter.
+Liveprotokollet gäller versionen före dagens textpush. Ingen extern HTML/CSS-validering har utförts.

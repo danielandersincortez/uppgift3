@@ -14,7 +14,7 @@
 3. Tre tänka-högt-test med verkliga personer har valts bort 2026-11-03. Det kravet är därför inte uppfyllt. De tekniska A1–A3 är inte mänskliga användartest.
 4. Kontrollera HTML och CSS i kursens validatorer. De lokala testerna ersätter inte W3C-validering.
 5. Läs själv de hänvisade boksidorna och rapporten. Lärarens invändning om självständigt arbete måste hanteras; tekniska rättningar visar inte att rapport eller kod har tagits fram självständigt. Kursen tillåter inte AI-genererad kod.
-6. Webbplatsen är publicerad på https://uppgift3gym.netlify.app/ och källkoden finns på https://github.com/danielandersincortez/uppgift3. Teknisk livekontroll genomförd 2026-11-03; se rapporten och dokumentation/publiceringskontroll-2026-11-03.json. Provning i andra webbläsare återstår.
+6. Webbplatsen är publicerad på https://uppgift3gym.netlify.app/ och källkoden finns på https://github.com/danielandersincortez/uppgift3. Senaste tekniska livekontroll genomförd 2026-12-10; se rapporten och dokumentation/publiceringskontroll-2026-12-10.json. Provning i andra webbläsare återstår.
 
 ## Formulär
 Endast HTML och CSS används. Webbläsaren kontrollerar obligatoriska fält och e-postformat. Formuläret går tillbaka till kontakt.html och visar ett demomeddelande. Inga riktiga bokningar eller utskick sker. GET-fälten syns i URL:en: använd endast påhittade uppgifter, även under användartest.
@@ -45,3 +45,5 @@ HTML-, CSS- och SVG-filerna har rensats från kodkommentarer 2026-11-01. Synligt
 2026-12-09: Webbversioner exporterade i Microsoft Paint med assistenthjälp. PNG-original bevarade. Rapportens resonemang om visuellt intryck kopplat till fotograferad boktext s. 38–39. Ingen extern validering har utförts.
 
 2026-12-09: Ny lokal granskning av rapport, länkar, HTML, CSS, responsivt bildbyte och formulär. Se dokumentation/granskning-2026-12-09.json. Kursens föreskrivna validering kvarstår: den lokala Nu-validatorns Java-program blockerades av Windows programkontroll. Ändringarna är inte publicerade i denna omgång.
+
+2026-12-10: Språk och uppgifter förtydligade i startsida, kontakt, gruppträning, om oss och rapport. Ny livekontroll före push av textändringarna: 45 vykontroller vid fem bredder, 18 interna resursadresser, responsivt bildbyte och demoformulär utan konstaterade fel. Netlify skriver om sidlänkar till adresser utan .html; rapportlänken är kontrollerad med detta i åtanke. Se publiceringskontroll-2026-12-10.json.
