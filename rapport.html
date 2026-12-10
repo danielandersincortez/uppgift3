@@ -53,7 +53,7 @@
           <strong>Lärosäte och utbildning:</strong> Linnéuniversitetet (LNU), Webbprogrammerare.<br>
           <strong>Kurs:</strong> 1ME321 Webbteknik.<br>
           <strong>Rapport uppdaterad:</strong> 10 december 2026.<br>
-          <strong>Version:</strong> 0.8. Uppgift: U3.
+          <strong>Version:</strong> 0.9. Uppgift: U3.
         </p>
       </header>
       <nav aria-label="Rapportens innehåll">
@@ -80,7 +80,7 @@
             <a href="#test">Tekniska kontroller</a>
           </li>
           <li>
-            <a href="#kallor">Källor och slutkontroll</a>
+            <a href="#kallor">Källor</a>
           </li>
         </ol>
       </nav>
@@ -292,7 +292,7 @@
         <h2>4. Bilder</h2>
         <p>När jag granskade den tidigare bilden såg jag att shortsen och fötterna inte såg naturliga ut. Jag ville därför byta till ett enklare motiv som passar målgruppen bättre.</p>
         <p>Jag ville visa en person med vanlig kroppsbyggnad som ser ut att må bra av att träna. Bilden skulle kännas välkomnande och inte fokusera på stora muskler eller en viss kroppsstorlek. Jag valde en bild av en leende kvinna med en hantel i ena handen och tummen upp med den andra. De gröna färgerna passar webbplatsens utseende.</p>
-        <p>Bilden togs fram med ChatGPTs bildverktyg utifrån mina önskemål. Jag granskade förslaget och bad om en hantel och tummen upp innan jag godkände bilden. En separat mobilversion togs därefter fram med samma motiv i ett smalare format. Den 9 december 2026 anpassades bildstorlekarna och bilderna exporterades som JPEG i Microsoft Paint med hjälp av AI-assistenten. Jag har inte själv utfört den manuella redigeringen.</p>
+        <p>Bilden togs fram med ChatGPTs bildverktyg utifrån mina önskemål. Jag granskade förslaget och bad om en hantel och tummen upp innan jag godkände bilden. En separat mobilversion togs därefter fram med samma motiv i ett smalare format. Den 9 december 2026 ändrade AI-assistenten bildstorlekarna och exporterade JPEG-filerna i Microsoft Paint. Jag har inte själv utfört den manuella redigeringen.</p>
         <h3>Bilder på startsidan</h3>
         <ul>
           <li><strong>images/traning-desktop.jpg:</strong> 1000 × 913 pixlar, 195 695 byte. Originalet var 1312 × 1199 pixlar och 1 859 125 byte. Bilden minskades med låsta proportioner och exporterades som JPEG med Paints standardinställning.</li>
@@ -336,7 +336,7 @@
           <dt>F6. Besökaren ska vid formulärförsök få obligatoriska fält och e-postformat kontrollerade samt efter ett giltigt demoförsök kunna läsa att ingen verklig bokning har gjorts.</dt>
           <dd>Uppfyllt vid den dokumenterade kontrollen. Obligatoriska fält och e-postformat kontrollerades, och ett giltigt försök visade demomeddelandet.</dd>
           <dt>F7. Besökaren ska kunna läsa huvudinnehåll och använda navigation och formulär vid skärmbredder på 350, 600, 900 och 1440 px utan horisontell rullning av hela sidan.</dt>
-          <dd>Uppfyllt i den lokala kontrollen den 9 december 2026 vid de fyra bredderna. Verkliga telefoner har inte testats.</dd>
+          <dd>Uppfyllt i den lokala kontrollen den 10 december 2026 vid de fyra bredderna samt 599 px. Schemat kan rullas i sidled i sin egen ruta på mobilen. Verkliga telefoner har inte testats.</dd>
           <dt>F8. Besökaren ska kunna använda länkar och formulär med tangentbord och se vilket element som har fokus; en hopplänk ska ge tillgång till huvudinnehållet.</dt>
           <dd>Uppfyllt i den automatiserade tangentbordskontrollen. Hopplänk och synliga fokusmarkeringar finns. Skärmläsartest är inte genomfört.</dd>
           <dt>F9. Besökaren ska från startsidans sidfot kunna öppna rapporten och från kontaktsidan kunna läsa gymmets och receptionens olika öppettider.</dt>
@@ -350,24 +350,24 @@
         <h2>
           6. Tekniska kontroller
         </h2>
-        <p>Den 9 december 2026 kontrollerades alla nio sidor lokalt i Chrome på Windows vid 350, 600, 900 och 1440 px. Inga trasiga bilder eller horisontella sidöverflöden hittades. Startsidan och rapporten kontrollerades även vid 599 px. Bildbytet valde rätt JPEG-fil på respektive sida om gränsen.</p>
-        <p>Formuläret kunde inte skickas med tomma obligatoriska fält eller felaktigt e-postformat. Ett giltigt försök med påhittade uppgifter visade demomeddelandet. Hopplänken var först i tangentbordsordningen på startsidan. Detta var automatiserade tekniska kontroller utan deltagare eller fysiska telefoner; de visar inte hur lätt besökare förstår sidan. Resultaten finns i <a href="dokumentation/granskning-2026-12-09.json">granskningsprotokollet</a>.</p>
-      </section>
-      <section id="kallor">
-        <h2>Källor och slutkontroll</h2>
-        <ul>
-          <li>Garrett, J. J. (2011). <cite>The Elements of User Experience: User-Centered Design for the Web and Beyond</cite>. 2. uppl. New Riders. <a href="https://www.peachpit.com/store/elements-of-user-experience-user-centered-design-for-9780321683687">Förlagets bokuppgifter</a>.</li>
-          <li>Linnéuniversitetet (u.å.). <a href="https://medieteknik.lnu.se/wt1/uppgifter/3/">Uppgiftsanvisning för U3</a>, <a href="https://medieteknik.lnu.se/wt1/om/examination/#requirements">examinationskrav</a> och <a href="https://medieteknik.lnu.se/wt1/downloads/rapport.zip">rapportmall</a>.</li>
-        </ul>
-        <p>Hänvisningarna om strategi, omfattning, struktur, navigering och informationsdesign har kontrollerats mot de fotograferade boksidorna. Titelblad och utgivningsuppgifter bekräftar Garretts andra upplaga från 2011, utgiven av New Riders. Resonemanget om verksamhetens visuella intryck bygger på den fotograferade boktexten på s. 38–39.</p>
+        <p>Den 10 december 2026 kontrollerades alla nio sidor lokalt i Chrome på Windows vid 350, 599, 600, 900 och 1440 px. Inga trasiga bilder eller horisontella sidöverflöden hittades. Bildbytet valde rätt JPEG-fil. Schemat ändrades så att tider och veckodagar hålls ihop; på mobilen går det att rulla tabellen i sidled inom dess egen ruta. Faktaraden och priskorten granskades också visuellt på mobil och dator.</p>
+        <p>Formuläret kunde inte skickas med tomma obligatoriska fält eller felaktigt e-postformat. Ett giltigt försök med påhittade uppgifter visade demomeddelandet. Hopplänken var först i tangentbordsordningen på startsidan. Detta var automatiserade tekniska kontroller utan deltagare eller fysiska telefoner; de visar inte hur lätt besökare förstår sidan. Resultaten finns i <a href="dokumentation/slutkontroll-2026-12-10.json">granskningsprotokollet</a>.</p>
         <h3>Kod och tillgänglighet</h3>
-        <p>Den lokala kodkontrollen den 10 december 2026 gav inga rapporterade HTML-fel eller varningar i de nio dokumenten. CSS-parsern och Chrome accepterade de kontrollerade deklarationerna. Interna fil- och fragmentlänkar hade inga saknade mål. Resultaten finns i <a href="dokumentation/lokal-kodkontroll-2026-12-10.json">kodprotokollet</a> och <a href="dokumentation/verifiering.txt">länkkontrollen</a>.</p>
+        <p>Den lokala kodkontrollen den 10 december 2026 gav inga rapporterade HTML-fel eller varningar i de nio dokumenten. CSS-parsern och Chrome accepterade de kontrollerade deklarationerna. Interna fil- och fragmentlänkar hade inga saknade mål. Resultaten finns i <a href="dokumentation/slutkontroll-2026-12-10.json">kodprotokollet</a> och <a href="dokumentation/verifiering.txt">länkkontrollen</a>.</p>
         <p>Kursens föreskrivna validering återstår. Den lokala Nu-validatorn kunde inte startas eftersom Windows programkontroll blockerade dess Java-program. Inga filer skickades till externa validatorer.</p>
         <p>Den tidigare <a href="dokumentation/tillganglighet-2026-11-03.json">tillgänglighetskontrollen från 3 november</a> gav inga konstaterade överträdelser i de provade vyerna, men kunde inte bedöma meddelandefältets kontrast fullständigt. Den är ingen garanti för full tillgänglighet. Skärmläsartest och egen manuell bildredigering återstår.</p>
         <h3>Publicering</h3>
         <p>Webbplatsen finns på <a href="https://uppgift3gym.netlify.app/">uppgift3gym.netlify.app</a> och koden på <a href="https://github.com/danielandersincortez/uppgift3">GitHub</a>. Netlify är kopplat till GitHub för automatisk publicering.</p>
         <p>Den 10 december 2026 kontrollerades alla nio publicerade sidor vid 350, 599, 600, 900 och 1440 px. Samtliga 45 vykontroller och 18 interna resursadresser fungerade utan konstaterade fel. Bilderna laddades, rätt bildversion valdes och inget horisontellt sidöverflöde hittades. Formulärets fältkontroller och demomeddelande provades med påhittade uppgifter. Kontrollen gjordes före denna dags textuppdatering och finns i <a href="dokumentation/publiceringskontroll-2026-12-10.json">publiceringsprotokollet</a>.</p>
-        <p>Projektets egen kod använder HTML och CSS utan JavaScript. Netlify lade vid livekontrollen till ett eget skript och en märkesknapp. Enligt kursens rekommendation används Netlify för publicering.</p>
+        <p>Projektets egen kod använder HTML och CSS utan JavaScript. Netlify lägger till ett eget skript och en märkesknapp vid publiceringen. Tillägget är kvar och ingår inte i projektets egna HTML- och CSS-filer.</p>
+      </section>
+      <section id="kallor">
+        <h2>7. Källor</h2>
+        <ul>
+          <li>Garrett, J. J. (2011). <cite>The Elements of User Experience: User-Centered Design for the Web and Beyond</cite>. 2. uppl. New Riders. <a href="https://www.peachpit.com/store/elements-of-user-experience-user-centered-design-for-9780321683687">Förlagets bokuppgifter</a>.</li>
+          <li>Linnéuniversitetet (u.å.). <a href="https://medieteknik.lnu.se/wt1/uppgifter/3/">Uppgiftsanvisning för U3</a>, <a href="https://medieteknik.lnu.se/wt1/om/examination/#requirements">examinationskrav</a> och <a href="https://medieteknik.lnu.se/wt1/downloads/rapport.zip">rapportmall</a>.</li>
+        </ul>
+        <p>Hänvisningarna om strategi, omfattning, struktur, navigering och informationsdesign har kontrollerats mot de fotograferade boksidorna. Titelblad och utgivningsuppgifter bekräftar Garretts andra upplaga från 2011, utgiven av New Riders. Resonemanget om verksamhetens visuella intryck bygger på den fotograferade boktexten på s. 38–39.</p>
       </section>
       <footer>
         <a href="index.html">← Till ActiveZone</a>

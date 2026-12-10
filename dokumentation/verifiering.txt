@@ -64,3 +64,11 @@ TEXT- OCH PUBLICERINGSKONTROLL 2026-12-10
 204 lokala referenser utan saknade mål eller fragment.
 Live: 45 sid-/breddkombinationer och 18 interna resursadresser utan konstaterade fel. Formulärkontroller och demomeddelande provade med påhittade uppgifter.
 Liveprotokollet gäller versionen före dagens textpush. Ingen extern HTML/CSS-validering har utförts.
+
+AVSLUTANDE LAYOUTKONTROLL 2026-12-10
+45 lokala sid-/breddkombinationer vid 350, 599, 600, 900 och 1440 px utan sidöverflöde eller trasiga bilder.
+Schemat håller ihop tider och veckodagar och kan rullas med tangentbord på mobilen.
+Priskortens rubriker, priser och knappar ligger i linje på dator. Mobilens faktarad, knappavstånd och avdelningsmarkering granskade.
+204 interna referenser utan saknade mål eller fragment. Kodkontroll: nio HTML-dokument och 405 CSS-deklarationer utan rapporterade fel.
+Netlifys märkesknapp lämnas kvar enligt önskemål. Ingen skriptpolicy har införts.
+Detaljer: slutkontroll-2026-12-10.json. Tidigare kontroller ovan gäller respektive tidigare version.

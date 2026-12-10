@@ -1,0 +1,2653 @@
+{
+  "date": "2026-12-10",
+  "scope": "Lokal kontroll efter avslutande text- och layoutjusteringar. Inga mänskliga deltagare eller fysiska telefoner. Ingen extern validatoruppladdning.",
+  "browser": {
+    "date": "2026-12-10",
+    "local": [
+      {
+        "file": "grupptraning.html",
+        "width": 350,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html",
+              "traning.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "gym.html",
+        "width": 350,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html",
+              "traning.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "index.html",
+        "width": 350,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "picture": "http://127.0.0.1:32916/images/traning-mobil.jpg",
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "kontakt.html",
+        "width": 350,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "om-oss.html",
+        "width": 350,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "priser.html",
+        "width": 350,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "pt.html",
+        "width": 350,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html",
+              "traning.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "rapport.html",
+        "width": 350,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [],
+        "local": [
+          {
+            "label": "Rapportens innehåll",
+            "links": [
+              "#syfte",
+              "#krav",
+              "#arbete",
+              "#bilder",
+              "#utvardering",
+              "#test",
+              "#kallor"
+            ]
+          }
+        ],
+        "reportLink": false,
+        "scripts": []
+      },
+      {
+        "file": "traning.html",
+        "width": 350,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "grupptraning.html",
+        "width": 599,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html",
+              "traning.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "gym.html",
+        "width": 599,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html",
+              "traning.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "index.html",
+        "width": 599,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "picture": "http://127.0.0.1:32916/images/traning-mobil.jpg",
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "kontakt.html",
+        "width": 599,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "om-oss.html",
+        "width": 599,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "priser.html",
+        "width": 599,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "pt.html",
+        "width": 599,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html",
+              "traning.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "rapport.html",
+        "width": 599,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [],
+        "local": [
+          {
+            "label": "Rapportens innehåll",
+            "links": [
+              "#syfte",
+              "#krav",
+              "#arbete",
+              "#bilder",
+              "#utvardering",
+              "#test",
+              "#kallor"
+            ]
+          }
+        ],
+        "reportLink": false,
+        "scripts": []
+      },
+      {
+        "file": "traning.html",
+        "width": 599,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "grupptraning.html",
+        "width": 600,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html",
+              "traning.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "gym.html",
+        "width": 600,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html",
+              "traning.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "index.html",
+        "width": 600,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "picture": "http://127.0.0.1:32916/images/traning-desktop.jpg",
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "kontakt.html",
+        "width": 600,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "om-oss.html",
+        "width": 600,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "priser.html",
+        "width": 600,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "pt.html",
+        "width": 600,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html",
+              "traning.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "rapport.html",
+        "width": 600,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [],
+        "local": [
+          {
+            "label": "Rapportens innehåll",
+            "links": [
+              "#syfte",
+              "#krav",
+              "#arbete",
+              "#bilder",
+              "#utvardering",
+              "#test",
+              "#kallor"
+            ]
+          }
+        ],
+        "reportLink": false,
+        "scripts": []
+      },
+      {
+        "file": "traning.html",
+        "width": 600,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "grupptraning.html",
+        "width": 900,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html",
+              "traning.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "gym.html",
+        "width": 900,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html",
+              "traning.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "index.html",
+        "width": 900,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "picture": "http://127.0.0.1:32916/images/traning-desktop.jpg",
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "kontakt.html",
+        "width": 900,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "om-oss.html",
+        "width": 900,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "priser.html",
+        "width": 900,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "pt.html",
+        "width": 900,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html",
+              "traning.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "rapport.html",
+        "width": 900,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [],
+        "local": [
+          {
+            "label": "Rapportens innehåll",
+            "links": [
+              "#syfte",
+              "#krav",
+              "#arbete",
+              "#bilder",
+              "#utvardering",
+              "#test",
+              "#kallor"
+            ]
+          }
+        ],
+        "reportLink": false,
+        "scripts": []
+      },
+      {
+        "file": "traning.html",
+        "width": 900,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "grupptraning.html",
+        "width": 1440,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html",
+              "traning.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "gym.html",
+        "width": 1440,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html",
+              "traning.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "index.html",
+        "width": 1440,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "picture": "http://127.0.0.1:32916/images/traning-desktop.jpg",
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "kontakt.html",
+        "width": 1440,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "om-oss.html",
+        "width": 1440,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "priser.html",
+        "width": 1440,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "pt.html",
+        "width": 1440,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html",
+              "traning.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      },
+      {
+        "file": "rapport.html",
+        "width": 1440,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [],
+        "local": [
+          {
+            "label": "Rapportens innehåll",
+            "links": [
+              "#syfte",
+              "#krav",
+              "#arbete",
+              "#bilder",
+              "#utvardering",
+              "#test",
+              "#kallor"
+            ]
+          }
+        ],
+        "reportLink": false,
+        "scripts": []
+      },
+      {
+        "file": "traning.html",
+        "width": 1440,
+        "status": 200,
+        "overflow": false,
+        "broken": [],
+        "h1": 1,
+        "global": [
+          "index.html",
+          "traning.html",
+          "priser.html",
+          "om-oss.html",
+          "kontakt.html",
+          "kontakt.html#provtraning"
+        ],
+        "local": [
+          {
+            "label": "Huvudmeny",
+            "links": [
+              "index.html",
+              "traning.html",
+              "priser.html",
+              "om-oss.html",
+              "kontakt.html",
+              "kontakt.html#provtraning"
+            ]
+          },
+          {
+            "label": "Brödsmulor",
+            "links": [
+              "index.html"
+            ]
+          },
+          {
+            "label": "Träningsformer",
+            "links": [
+              "traning.html",
+              "gym.html",
+              "grupptraning.html",
+              "pt.html"
+            ]
+          },
+          {
+            "label": "Sidfotsmeny",
+            "links": [
+              "gym.html",
+              "grupptraning.html",
+              "pt.html",
+              "priser.html",
+              "kontakt.html"
+            ]
+          }
+        ],
+        "reportLink": true,
+        "scripts": []
+      }
+    ],
+    "live": [],
+    "failures": [],
+    "browser": "159.0.8154.58",
+    "form": {
+      "emptyInvalid": true,
+      "badEmailRejected": true,
+      "resultVisible": true,
+      "url": "http://127.0.0.1:32916/kontakt.html?arende=provtraning&namn=Testperson&epost=test%40example.invalid&telefon=&datum=&traningsform=gym&tid=10-12&meddelande=&demo=ja#form-demo"
+    },
+    "skipLinkFirst": true,
+    "visualDetails": [
+      {
+        "file": "grupptraning.html",
+        "width": 350,
+        "table": {
+          "width": 310,
+          "scrollWidth": 512,
+          "cells": [
+            {
+              "text": "Måndag",
+              "whiteSpace": "nowrap",
+              "overflowWrap": "normal"
+            },
+            {
+              "text": "17.30",
+              "whiteSpace": "nowrap",
+              "overflowWrap": "normal"
+            },
+            {
+              "text": "Stark tillsammans",
+              "whiteSpace": "normal",
+              "overflowWrap": "normal"
+            },
+            {
+              "text": "45 min",
+              "whiteSpace": "nowrap",
+              "overflowWrap": "normal"
+            }
+          ]
+        }
+      },
+      {
+        "file": "grupptraning.html",
+        "width": 1440,
+        "table": {
+          "width": 1180,
+          "scrollWidth": 1180,
+          "cells": [
+            {
+              "text": "Måndag",
+              "whiteSpace": "nowrap",
+              "overflowWrap": "normal"
+            },
+            {
+              "text": "17.30",
+              "whiteSpace": "nowrap",
+              "overflowWrap": "normal"
+            },
+            {
+              "text": "Stark tillsammans",
+              "whiteSpace": "normal",
+              "overflowWrap": "normal"
+            },
+            {
+              "text": "45 min",
+              "whiteSpace": "nowrap",
+              "overflowWrap": "normal"
+            }
+          ]
+        }
+      },
+      {
+        "file": "priser.html",
+        "width": 1440,
+        "positions": [
+          {
+            "h3": 92,
+            ".price": 155,
+            "a": 427
+          },
+          {
+            "h3": 92,
+            ".price": 155,
+            "a": 427
+          },
+          {
+            "h3": 92,
+            ".price": 155,
+            "a": 427
+          }
+        ]
+      }
+    ],
+    "liveNote": "Inte omprovad: ändringarna är ännu inte publicerade."
+  },
+  "code": {
+    "date": "2026-12-10",
+    "tools": {
+      "html": "html-validate 10.0.0, html-validate:standard",
+      "css": "css-tree 3.1.0 syntax parser and declaration lexer"
+    },
+    "html": [
+      {
+        "file": "grupptraning.html",
+        "errorCount": 0,
+        "warningCount": 0,
+        "messages": []
+      },
+      {
+        "file": "gym.html",
+        "errorCount": 0,
+        "warningCount": 0,
+        "messages": []
+      },
+      {
+        "file": "index.html",
+        "errorCount": 0,
+        "warningCount": 0,
+        "messages": []
+      },
+      {
+        "file": "kontakt.html",
+        "errorCount": 0,
+        "warningCount": 0,
+        "messages": []
+      },
+      {
+        "file": "om-oss.html",
+        "errorCount": 0,
+        "warningCount": 0,
+        "messages": []
+      },
+      {
+        "file": "priser.html",
+        "errorCount": 0,
+        "warningCount": 0,
+        "messages": []
+      },
+      {
+        "file": "pt.html",
+        "errorCount": 0,
+        "warningCount": 0,
+        "messages": []
+      },
+      {
+        "file": "rapport.html",
+        "errorCount": 0,
+        "warningCount": 0,
+        "messages": []
+      },
+      {
+        "file": "traning.html",
+        "errorCount": 0,
+        "warningCount": 0,
+        "messages": []
+      }
+    ],
+    "css": [
+      {
+        "file": "css/style.css",
+        "errors": [],
+        "lexerLimitations": [
+          {
+            "property": "width",
+            "value": "min(1180px,calc(100% - 2.5rem))",
+            "line": 16,
+            "message": "Mismatch\n  syntax: auto | <length> | <percentage> | min-content | max-content | fit-content | fit-content( <length-percentage> ) | stretch | <-non-standard-size>\n   value: min(1180px,calc(100% - 2.5rem))\n  --------^"
+          },
+          {
+            "property": "font-size",
+            "value": "clamp(2.65rem,6.4vw,5.6rem)",
+            "line": 32,
+            "message": "Mismatch\n  syntax: <absolute-size> | <relative-size> | <length-percentage>\n   value: clamp(2.65rem,6.4vw,5.6rem)\n  --------^"
+          },
+          {
+            "property": "font-size",
+            "value": "clamp(1.9rem,3.4vw,3rem)",
+            "line": 33,
+            "message": "Mismatch\n  syntax: <absolute-size> | <relative-size> | <length-percentage>\n   value: clamp(1.9rem,3.4vw,3rem)\n  --------^"
+          },
+          {
+            "property": "font-size",
+            "value": "clamp(2.6rem,5.5vw,4.5rem)",
+            "line": 70,
+            "message": "Mismatch\n  syntax: <absolute-size> | <relative-size> | <length-percentage>\n   value: clamp(2.6rem,5.5vw,4.5rem)\n  --------^"
+          }
+        ],
+        "unverified": [
+          {
+            "property": "--ink",
+            "line": 1,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "--muted",
+            "line": 1,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "--paper",
+            "line": 1,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "--white",
+            "line": 1,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "--line",
+            "line": 2,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "--orange",
+            "line": 2,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "--green",
+            "line": 2,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "--dark",
+            "line": 2,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "--radius",
+            "line": 2,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "background",
+            "line": 8,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "color",
+            "line": 8,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "background",
+            "line": 19,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "background",
+            "line": 20,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "border-bottom",
+            "line": 20,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "background",
+            "line": 28,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "background",
+            "line": 37,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "color",
+            "line": 38,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "border-radius",
+            "line": 41,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "background",
+            "line": 41,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "background",
+            "line": 42,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "background",
+            "line": 45,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "color",
+            "line": 48,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "border-block",
+            "line": 49,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "color",
+            "line": 51,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "color",
+            "line": 54,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "border",
+            "line": 56,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "border-radius",
+            "line": 56,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "color",
+            "line": 57,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "color",
+            "line": 58,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "background",
+            "line": 60,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "background",
+            "line": 61,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "border-radius",
+            "line": 61,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "color",
+            "line": 64,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "border-bottom",
+            "line": 66,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "background",
+            "line": 68,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "border-color",
+            "line": 68,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "border-bottom",
+            "line": 77,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "color",
+            "line": 91,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "background",
+            "line": 93,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "border-bottom",
+            "line": 94,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "border",
+            "line": 98,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "border-radius",
+            "line": 98,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "color",
+            "line": 103,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          },
+          {
+            "property": "color",
+            "line": 115,
+            "reason": "CSS custom property or var() requires computed/browser checking"
+          }
+        ],
+        "browserRejected": [],
+        "declarationsChecked": 347
+      },
+      {
+        "file": "rapport-inline.css",
+        "errors": [],
+        "lexerLimitations": [
+          {
+            "property": "padding",
+            "value": "clamp(1rem,4vw,3rem)",
+            "line": 6,
+            "message": "Mismatch\n  syntax: [ <length> | <percentage> ]{1,4}\n   value: clamp(1rem,4vw,3rem)\n  --------^"
+          },
+          {
+            "property": "font-size",
+            "value": "clamp(2rem,5vw,3rem)",
+            "line": 8,
+            "message": "Mismatch\n  syntax: <absolute-size> | <relative-size> | <length-percentage>\n   value: clamp(2rem,5vw,3rem)\n  --------^"
+          }
+        ],
+        "unverified": [],
+        "browserRejected": [],
+        "declarationsChecked": 58
+      }
+    ]
+  },
+  "targeted": {
+    "date": "2026-12-10",
+    "navigation": [
+      {
+        "file": "gym.html",
+        "current": "location",
+        "background": "rgb(228, 232, 220)"
+      },
+      {
+        "file": "grupptraning.html",
+        "current": "location",
+        "background": "rgb(228, 232, 220)"
+      },
+      {
+        "file": "pt.html",
+        "current": "location",
+        "background": "rgb(228, 232, 220)"
+      }
+    ],
+    "tableScroll": {
+      "scrollLeft": 202,
+      "width": 310,
+      "scrollWidth": 512,
+      "focused": true
+    },
+    "report": {
+      "lastHeading": "7. Källor",
+      "checksInSources": 0
+    }
+  },
+  "netlify": "Märkesknappen lämnas kvar enligt Daniels önskemål. Ingen skriptpolicy eller ändring av Netlifys inställningar har införts.",
+  "links": {
+    "references": 204,
+    "errors": []
+  }
+}
